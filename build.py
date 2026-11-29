@@ -31,7 +31,7 @@ ICONS = {
  "copyright": '<path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M14.8 9.6a3.3 3.3 0 1 0 0 4.8"/>',
  "video-production": '<rect x="3" y="9" width="18" height="11" rx="2"/><path d="M3 9l3-5h4L7 9M10 9l3-5h4l-3 5M17 9l3-5"/>',
 }
-APP_LOGIN = "https://app.eminentdestino.com/login"
+APP_LOGIN = "https://mm.eminentdestino.com/login"
 APP_APPLY = "https://app.eminentdestino.com/apply"
 ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
