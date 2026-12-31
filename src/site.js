@@ -350,7 +350,7 @@ if(form){
     m.className="msg ok"; m.textContent=t("msg.ok").replace("{email}",CONTACT_EMAIL);
   });
 }
-$("#yr").textContent=new Date().getFullYear();
+$("#yr").textContent=Math.max(2027,new Date().getFullYear());
 
 /* =====================================================================
    START

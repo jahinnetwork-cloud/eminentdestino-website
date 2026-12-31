@@ -200,7 +200,7 @@ FLOW = '''
 PAYOUT_CHIPS = '''
         <div class="chipgroup">
           <h3 data-i18n="mcn.methods">Payout methods</h3>
-          <ul class="chips"><li data-i18n="pay.1">Bank transfer</li><li>KBZ Pay</li><li data-i18n="pay.crypto">Crypto</li><li data-i18n="pay.2">PayNow</li><li>GrabPay</li><li>Payoneer</li><li>PayPal</li><li class="more" data-i18n="pay.more">and many more</li></ul>
+          <ul class="chips"><li data-i18n="pay.1">Bank transfer</li><li>KBZ Pay</li><li>Wave Money</li><li>PromptPay</li><li>TrueMoney</li><li data-i18n="pay.2">PayNow</li><li>GrabPay</li><li>DBS PayLah!</li><li>Payoneer</li><li>PayPal</li><li data-i18n="pay.crypto">Crypto</li><li class="more" data-i18n="pay.more">and many more</li></ul>
         </div>
         <div class="chipgroup">
           <h3 data-i18n="mcn.currency">Payout currencies</h3>
@@ -514,7 +514,7 @@ def why_section():
           <h3 data-i18n="{k}t">{t}</h3>
           <p data-i18n="{k}d">{d}</p>
         </article>''' for n, (k, t, d) in enumerate(pillars))
-    methods = ["Bank transfer", "KBZ Pay", "Crypto", "PayNow", "GrabPay", "Payoneer", "PayPal", "and many more"]
+    methods = ["Bank transfer", "KBZ Pay", "Wave Money", "PromptPay", "TrueMoney", "PayNow", "GrabPay", "DBS PayLah!", "Payoneer", "PayPal", "Crypto", "and many more"]
     keys = {"Bank transfer": "pay.1", "Crypto": "pay.crypto", "and many more": "pay.more"}
     ticker = "".join(f'<div class="marquee__item"' + (f' data-i18n="{keys[m]}"' if m in keys else '') + f'>{m}</div>' for m in methods * 2)
     return f'''
