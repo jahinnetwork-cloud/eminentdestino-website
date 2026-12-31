@@ -20,8 +20,11 @@
         "Crypto"
       ],
       "meth": [
+        "Bank transfer",
         "KBZ Pay",
-        "Crypto"
+        "Crypto",
+        "PayPal",
+        "Other local payment methods"
       ],
       "end": "Many countries have restrictions, so we provide these payments (crypto, KBZ Pay and other payment methods) through our United Arab Emirates branch."
     },
@@ -41,8 +44,11 @@
         "ခရစ်ပ်တို"
       ],
       "meth": [
+        "ဘဏ်လွှဲပြောင်းမှု",
         "KBZ Pay",
-        "ခရစ်ပ်တို"
+        "ခရစ်ပ်တို",
+        "PayPal",
+        "အခြား ဒေသခံ ငွေပေးချေမှုနည်းလမ်းများ"
       ],
       "end": "နိုင်ငံများစွာတွင် ကန့်သတ်ချက်များ ရှိတတ်သောကြောင့် ခရစ်ပ်တိုငွေပေးချေမှု၊ KBZ Pay နှင့် အခြားငွေပေးချေမှုနည်းလမ်းများကို ကျွန်ုပ်တို့၏ ယူနိုက်တက်အာရပ်အမီးရိတ်စ် ဘရန့်ချ်မှတစ်ဆင့် ပံ့ပိုးပေးပါသည်။"
     }
@@ -73,8 +79,8 @@
         "Bank transfer",
         "PayNow",
         "GrabPay",
-        "Payoneer",
         "PayPal",
+        "Payoneer",
         "Crypto"
       ]
     },
@@ -99,8 +105,8 @@
         "ဘဏ်လွှဲပြောင်းမှု",
         "PayNow",
         "GrabPay",
-        "Payoneer",
         "PayPal",
+        "Payoneer",
         "ခရစ်ပ်တို"
       ]
     }
@@ -128,8 +134,9 @@
       ],
       "meth": [
         "Bank transfer",
-        "Payoneer",
+        "Local Thai payment methods",
         "PayPal",
+        "Payoneer",
         "Crypto"
       ]
     },
@@ -151,8 +158,9 @@
       ],
       "meth": [
         "ဘဏ်လွှဲပြောင်းမှု",
-        "Payoneer",
+        "ထိုင်းဒေသခံ ငွေပေးချေမှုနည်းလမ်းများ",
         "PayPal",
+        "Payoneer",
         "ခရစ်ပ်တို"
       ]
     }

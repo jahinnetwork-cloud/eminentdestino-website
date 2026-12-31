@@ -206,7 +206,7 @@ PAYOUT_CHIPS = '''
           <h3 data-i18n="mcn.currency">Payout currencies</h3>
           <ul class="chips"><li>SGD</li><li>MMK</li><li>THB</li><li>USD</li><li>EUR</li><li>GBP</li></ul>
         </div>
-        <p class="atoz" data-i18n="pay.atoz">Payouts from A to Z: bank transfer, wallets like KBZ Pay and PayNow, crypto and more. We send payments to creators and partners around the world, subject to each country's rules and compliance checks.</p>'''
+        <p class="atoz" data-i18n="pay.atoz">Payouts from A to Z: bank transfer in every country, local wallets like KBZ Pay and PayNow, PayPal, crypto and more. We send payments to creators and partners around the world, subject to each country's rules and compliance checks.</p>'''
 
 SITE = "https://www.eminentdestino.com"
 
@@ -515,7 +515,8 @@ def why_section():
           <p data-i18n="{k}d">{d}</p>
         </article>''' for n, (k, t, d) in enumerate(pillars))
     methods = ["Bank transfer", "KBZ Pay", "Crypto", "PayNow", "GrabPay", "Payoneer", "PayPal", "and many more"]
-    ticker = "".join(f'<div class="marquee__item">{m}</div>' for m in methods * 2)
+    keys = {"Bank transfer": "pay.1", "Crypto": "pay.crypto", "and many more": "pay.more"}
+    ticker = "".join(f'<div class="marquee__item"' + (f' data-i18n="{keys[m]}"' if m in keys else '') + f'>{m}</div>' for m in methods * 2)
     return f'''
   <section class="sec why" id="why">
     <div class="wrap why__grid">
@@ -665,11 +666,18 @@ def home_main():
       <div class="pt__head" data-reveal>
         <p class="pt__eyebrow"><i></i><span data-i18n="pt.eyebrow">White label &amp; API partners</span></p>
         <h2 class="pt__title" data-i18n="pt.title">Partner with Eminent Destino.</h2>
-        <p class="pt__lead" data-i18n="pt.lead">Companies in Myanmar, Thailand and Singapore can partner with us. We provide white label and API services to partners, with custom rates and a low revenue share.</p>
+        <p class="pt__lead" data-i18n="pt.lead">Any B2B company in Myanmar, Thailand or anywhere in Southeast Asia can partner with us. We work fully under your branding, white label everything and cooperate with you end to end. Just email us.</p>
         <div class="pt__open"><span data-i18n="pt.open">Open to companies in</span>
           <a href="countries/myanmar.html" data-i18n="c.mm">Myanmar</a><a href="countries/thailand.html" data-i18n="c.th">Thailand</a><a href="countries/singapore.html" data-i18n="c.sg">Singapore</a>
         </div>
       </div>
+      <ul class="pt__chips" data-reveal>
+        <li>{CHECK}<span data-i18n="pt.f1">Full branding: your name, logo and domain</span></li>
+        <li>{CHECK}<span data-i18n="pt.f2">White label for media companies</span></li>
+        <li>{CHECK}<span data-i18n="pt.f3">Royalty reporting tools</span></li>
+        <li>{CHECK}<span data-i18n="pt.f4">Music distribution under your brand</span></li>
+        <li>{CHECK}<span data-i18n="pt.f5">A very low revenue share</span></li>
+      </ul>
       <div class="pt__cards">
         <article class="pt__card" data-reveal>
           <div class="pt__art">{art.SERVICE_ART["white-label"]}</div>
@@ -684,13 +692,14 @@ def home_main():
         <article class="pt__card" data-reveal style="--d:.2s">
           <div class="pt__art">{art.RATE_ART}</div>
           <h3 data-i18n="pt.c3t">Custom rates</h3>
-          <p data-i18n="pt.c3d">Partners get custom rates with a low revenue share. Tell us about your business and we will make you an offer.</p>
+          <p data-i18n="pt.c3d">Partners get custom rates with a very low revenue share. Tell us about your business and we will make you an offer.</p>
         </article>
       </div>
       <div class="pt__join" data-reveal>
         <div><h3 data-i18n="pt.join">Join us.</h3><p data-i18n="pt.joinp">Tell us about your company and our team will get back to you.</p></div>
         <div class="pt__btns">
           <a class="btn" href="{APP_APPLY}"><span data-i18n="pt.btn1">Join us</span>{ARROW}</a>
+          <a class="btn btn--dark" href="mailto:info@eminentdestino.com"><span data-i18n="pt.mail">Email us</span></a>
           <a class="btn btn--dark" href="#contact" data-interest="api"><span data-i18n="wl.cta1">Request API access</span></a>
         </div>
       </div>
