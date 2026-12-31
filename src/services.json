@@ -828,14 +828,15 @@
     "extra": "",
     "en": {
       "t": "Movie & Film Protection",
-      "tag": "Protect your films and collect revenue from unauthorized uploads with Content ID claims.",
-      "p": "Movies and films are often uploaded without permission. EDO helps film owners protect their work: when others upload your content, Content ID claims let you collect the revenue from those uploads and, where the platform's rules allow, have the unauthorized use stopped. Results depend on the rights you hold and platform review.",
+      "tag": "We work with film and movie channel owners to protect their movies, grow their reach and collect revenue from unauthorized uploads.",
+      "p": "We work with film and movie channel owners to protect their movies, extend their reach and grow their YouTube channels. Movies and films are often uploaded without permission. EDO helps film owners protect their work: when others upload your content, Content ID claims let you collect the revenue from those uploads and, where the platform's rules allow, have the unauthorized use stopped. Results depend on the rights you hold and platform review.",
       "for": "Film producers, studios, distributors and rights holders whose movies are being reused or re-uploaded without permission.",
       "b": [
         "Content ID claiming for movies and films",
         "Revenue from claimed unauthorized uploads",
         "Stopping unauthorized use where platform rules allow",
-        "Claim and revenue reporting"
+        "Claim and revenue reporting",
+        "Reach and YouTube channel growth for film and movie channels"
       ],
       "s": [
         "Send us your film, proof of ownership and the territories you hold rights for.",
@@ -871,14 +872,15 @@
     },
     "my": {
       "t": "ရုပ်ရှင်နှင့် ဖလင် ကာကွယ်ရေး",
-      "tag": "သင့်ရုပ်ရှင်များကို ကာကွယ်ပြီး ခွင့်ပြုချက်မရှိ တင်ထားသော ဗီဒီယိုများမှ Content ID claim ဖြင့် ဝင်ငွေရယူပါ။",
-      "p": "ရုပ်ရှင်နှင့် ဖလင်များကို ခွင့်ပြုချက်မရှိဘဲ တင်ကြတတ်ပါသည်။ EDO သည် ရုပ်ရှင်ပိုင်ရှင်များ၏ လက်ရာကို ကာကွယ်ရာတွင် ကူညီပါသည်။ သူတစ်ပါးက သင့်အကြောင်းအရာကို တင်ထားသောအခါ Content ID claim ဖြင့် ထိုဗီဒီယိုများမှ ဝင်ငွေကို သင်ရယူနိုင်ပြီး ပလက်ဖောင်းစည်းမျဉ်းက ခွင့်ပြုပါက ခွင့်ပြုချက်မရှိသော အသုံးပြုမှုကို ရပ်တန့်နိုင်ပါသည်။ ရလဒ်သည် သင်ကိုင်ဆောင်သော အခွင့်အရေးနှင့် ပလက်ဖောင်းစစ်ဆေးမှုအပေါ် မူတည်ပါသည်။",
+      "tag": "ရုပ်ရှင်နှင့် ဖလင်ချန်နယ်ပိုင်ရှင်များနှင့် လက်တွဲ၍ ၎င်းတို့၏ ရုပ်ရှင်များကို ကာကွယ်ရန်၊ လွှမ်းမိုးမှုကို တိုးမြှင့်ရန်နှင့် ခွင့်ပြုချက်မရှိ ဗီဒီယိုများမှ ဝင်ငွေရယူရန် ကူညီပါသည်။",
+      "p": "ကျွန်ုပ်တို့သည် ရုပ်ရှင်နှင့် ဖလင်ချန်နယ်ပိုင်ရှင်များနှင့် လက်တွဲ၍ ၎င်းတို့၏ ရုပ်ရှင်များကို ကာကွယ်ရန်၊ လွှမ်းမိုးမှုကို တိုးမြှင့်ရန်နှင့် YouTube ချန်နယ်ကြီးထွားမှုကို မြှင့်တင်ရန် လုပ်ကိုင်ပါသည်။ ရုပ်ရှင်နှင့် ဖလင်များကို ခွင့်ပြုချက်မရှိဘဲ တင်ကြတတ်ပါသည်။ EDO သည် ရုပ်ရှင်ပိုင်ရှင်များ၏ လက်ရာကို ကာကွယ်ရာတွင် ကူညီပါသည်။ သူတစ်ပါးက သင့်အကြောင်းအရာကို တင်ထားသောအခါ Content ID claim ဖြင့် ထိုဗီဒီယိုများမှ ဝင်ငွေကို သင်ရယူနိုင်ပြီး ပလက်ဖောင်းစည်းမျဉ်းက ခွင့်ပြုပါက ခွင့်ပြုချက်မရှိသော အသုံးပြုမှုကို ရပ်တန့်နိုင်ပါသည်။ ရလဒ်သည် သင်ကိုင်ဆောင်သော အခွင့်အရေးနှင့် ပလက်ဖောင်းစစ်ဆေးမှုအပေါ် မူတည်ပါသည်။",
       "for": "ရုပ်ရှင်များကို ခွင့်ပြုချက်မရှိဘဲ ပြန်လည်အသုံးပြု သို့မဟုတ် ပြန်တင်ခံနေရသော ရုပ်ရှင်ထုတ်လုပ်သူများ၊ စတူဒီယိုများ၊ ဖြန့်ချိသူများနှင့် အခွင့်အရေးပိုင်ရှင်များ။",
       "b": [
         "ရုပ်ရှင်နှင့် ဖလင်များအတွက် Content ID claim",
         "claim လုပ်ထားသော ခွင့်ပြုချက်မရှိ ဗီဒီယိုများမှ ဝင်ငွေ",
         "ပလက်ဖောင်းစည်းမျဉ်းက ခွင့်ပြုပါက ခွင့်ပြုချက်မရှိသော အသုံးပြုမှုကို ရပ်တန့်ခြင်း",
-        "claim နှင့် ဝင်ငွေ အစီရင်ခံစာ"
+        "claim နှင့် ဝင်ငွေ အစီရင်ခံစာ",
+        "ရုပ်ရှင်ချန်နယ်များအတွက် လွှမ်းမိုးမှုနှင့် YouTube ချန်နယ်ကြီးထွားမှု"
       ],
       "s": [
         "သင့်ရုပ်ရှင်၊ ပိုင်ဆိုင်မှုအထောက်အထားနှင့် အခွင့်အရေးရှိသော နယ်မြေများကို ပို့ပေးပါ။",

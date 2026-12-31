@@ -301,10 +301,10 @@ if(matchMedia("(pointer:fine)").matches){
    API SAMPLE (home + API page)
    ===================================================================== */
 const SAMPLES={
- release:{req:'POST /v1/releases\nAuthorization: Bearer YOUR_API_KEY\n\n{\n  "title": "Ayeyarwady Nights",\n  "artist_id": "art_1024",\n  "type": "single",\n  "territories": ["worldwide"],\n  "release_date": "2026-11-01"\n}',
+ release:{req:'POST /v1/releases\nAuthorization: Bearer YOUR_API_KEY\n\n{\n  "title": "Ayeyarwady Nights",\n  "artist_id": "art_1024",\n  "type": "single",\n  "territories": ["worldwide"],\n  "release_date": "2027-02-01"\n}',
           res:'201 Created\n{\n  "id": "rel_88f2",\n  "status": "in_review",\n  "brand": "your-label"\n}'},
- statement:{req:'GET /v1/statements?period=2026-09\nAuthorization: Bearer YOUR_API_KEY',
-          res:'200 OK\n{\n  "period": "2026-09",\n  "status": "ready",\n  "payout_currency": "SGD",\n  "download_url": "https://…/statement.csv"\n}'},
+ statement:{req:'GET /v1/statements?period=2027-01\nAuthorization: Bearer YOUR_API_KEY',
+          res:'200 OK\n{\n  "period": "2027-01",\n  "status": "ready",\n  "payout_currency": "SGD",\n  "download_url": "https://…/statement.csv"\n}'},
  webhook:{req:'POST https://your-app.com/edo-webhook\nX-EDO-Signature: sha256=…',
           res:'{\n  "event": "claim.resolved",\n  "channel_id": "ch_5521",\n  "status": "monetized"\n}'}
 };

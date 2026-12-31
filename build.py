@@ -125,7 +125,7 @@ def footer(home, pre=None):
       <a href="{cpre}singapore.html" data-i18n="c.sg">Singapore</a><a href="{cpre}myanmar.html" data-i18n="c.mm">Myanmar</a><a href="{cpre}thailand.html" data-i18n="c.th">Thailand</a>
     </div>
     <div class="ftr__legal">
-      <span>© <span id="yr">2026</span> EMINENT DESTINO PTE. LTD. <span data-i18n="ft.rights">All rights reserved.</span></span>
+      <span>© <span id="yr">2027</span> EMINENT DESTINO PTE. LTD. <span data-i18n="ft.rights">All rights reserved.</span></span>
       <a href="{'' if home else '../'}singapore-data-protection.html" data-i18n="ft.dp">Singapore Data Protection</a>
       <a href="#top" data-i18n="ft.top">Back to top</a>
     </div>
@@ -929,21 +929,9 @@ def country_main(c):
     meth = ""
     if en.get("meth"):
         meth = '<div class="chipgroup"><h3 data-i18n="cty.meth">Payout methods</h3><ul class="chips">' + "".join(f'<li>{f(f"meth.{k}")}</li>' for k in range(len(en["meth"]))) + '</ul></div>'
-    via = ""
-    if "via_t" in en:
-        via = f'''
-      <div class="payvia" data-reveal style="--d:.1s">
-        {f("via_t", "h3")}
-        <div class="payflow" aria-hidden="true">
-          <div class="payflow__n"><b data-i18n="c.ae">United Arab Emirates</b><small data-i18n="pf.branch">Eminent Destino branch</small></div>
-          <span class="payflow__line"><i></i></span>
-          <div class="payflow__n payflow__n--to"><b data-i18n="c.{code}">{name}</b><small data-i18n="pf.creators">Creators and partners</small></div>
-        </div>
-        {f("via_p", "p")}
-      </div>'''
-    notes = "".join(f'<li><span class="note__i">i</span>{f(f"n.{k}")}</li>' for k in range(len(en["n"])))
     svcs = "".join(f'<a href="../services/{x["id"]}.html"><span class="ico">{svg(ICONS[x["id"]])}</span><span data-s="{x["id"]}|t">{esc(x["en"]["t"])}</span></a>' for x in SERVICES)
     others = "".join(f'''<a class="cty-other" href="{o["slug"]}.html"><span class="cty-other__code" aria-hidden="true">{o["code"]}</span><strong data-s="{o["id"]}|t">{esc(o["en"]["t"])}</strong>{ARROW}</a>''' for o in COUNTRIES if o["id"] != cid)
+    end_note = (f'<section class="cty-end"><div class="wrap"><p data-s="{cid}|end">{esc(en["end"])}</p></div></section>' if en.get("end") else "")
     return f'''
   <section class="sp-hero cty-hero">
     <div class="sp-art cty-art" aria-hidden="true">{art.PIN}</div>
@@ -982,7 +970,7 @@ def country_main(c):
           {f("pay_p", "p", 'class="lead"')}
           <div class="chipgroup"><h3 data-i18n="cty.cur">Payout currencies</h3><ul class="chips">{cur}</ul></div>
           {meth}
-        </div>{via}
+        </div>
       </div>
     </div>
   </section>
@@ -994,13 +982,6 @@ def country_main(c):
     </div>
   </section>
 
-  <section class="sec">
-    <div class="wrap">
-      <h2 data-reveal data-i18n="cty.good">Good to know</h2>
-      <ul class="cty-notes" data-reveal>{notes}</ul>
-    </div>
-  </section>
-
   <section class="sec sec--tint">
     <div class="wrap">
       <h2 style="font-size:clamp(1.6rem,3vw,2.4rem)" data-reveal data-i18n="cty.others">Other countries</h2>
@@ -1009,6 +990,7 @@ def country_main(c):
   </section>
 {sea_strip()}
 {contact(True)}
+{end_note}
 '''
 
 # ---------------------------------------------------------------- WRITE
