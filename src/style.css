@@ -711,3 +711,52 @@ html[lang="my"] .ac h3{line-height:1.25}
 .hdr__apply{white-space:nowrap}
 @media (max-width:560px){html[lang="my"] .hdr__apply{padding:.4rem .8rem;font-size:.82rem}html[lang="my"] .lang button{padding:.4rem .6rem}}
 @media (max-width:379px){html[lang="my"] .hdr__end .hdr__apply{display:none}}
+
+/* service hero: animated illustration (white variant) */
+.sp-art{opacity:1 !important;color:inherit;width:min(34vw,380px);bottom:64px;animation:none}
+.sp-art .tile__art{--c0:#E04E00;--c1:#fff;--c2:#FFE1C7;--c3:rgba(255,255,255,.28);--c4:#8A2E00;position:relative !important;right:auto;bottom:auto;width:100%;filter:drop-shadow(0 28px 36px rgba(60,15,0,.35))}
+@media (max-width:900px){.sp-art{width:40vw;right:-3vw;bottom:70px;opacity:.28 !important}}
+@media (max-width:520px){.sp-art{width:46vw;right:-8vw;opacity:.2 !important}}
+
+/* SEA markets section */
+.mk{position:relative;overflow:hidden}
+.mk__top{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.mk__eyebrow{display:inline-flex;align-items:center;gap:.6rem;font:600 .8rem var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:var(--orange-deep)}
+.mk__eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--orange);animation:edPing 2s infinite}
+.mk h2{margin-top:1rem;font-size:clamp(2.1rem,4.8vw,3.8rem);text-wrap:balance}
+.mk .lead{margin-top:1.2rem;max-width:48ch;color:var(--muted)}
+.seamap{position:relative;aspect-ratio:5/4;min-height:300px;overflow:hidden;border-radius:36px;color:#fff;background:radial-gradient(circle at 25% 20%,rgba(255,255,255,.28),transparent 45%),linear-gradient(135deg,#FF8A2B,#E04E00 62%,#B93A00);box-shadow:0 40px 70px -40px rgba(224,78,0,.75)}
+.seamap::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.28) 1.2px,transparent 1.6px);background-size:22px 22px;mask-image:radial-gradient(circle at 50% 50%,#000 30%,transparent 78%);-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 30%,transparent 78%)}
+.seamap__wm{position:absolute;right:5%;bottom:-6%;font:800 clamp(6rem,18vw,12rem)/1 var(--f-display);letter-spacing:-.06em;color:rgba(255,255,255,.12);pointer-events:none}
+.seamap__lines{position:absolute;inset:0;width:100%;height:100%}
+.seamap__lines path{fill:none;stroke:rgba(255,255,255,.85);stroke-width:1.6;stroke-dasharray:2 3.4;vector-effect:non-scaling-stroke;animation:arc 1.6s linear infinite}
+.seapin{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:.3rem;white-space:nowrap}
+.seapin i{display:block;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.8)}
+.seapin b{font:600 .66rem var(--f-body);color:rgba(255,255,255,.9)}
+.seapin--main i{position:relative;width:20px;height:20px;background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.28)}
+.seapin--main i::before{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--orange-deep)}
+.seapin--main i::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #fff;animation:ringOut 2.4s ease-out infinite}
+.seapin--main b{font:800 clamp(.85rem,1.4vw,1.05rem) var(--f-display);color:#fff;text-shadow:0 2px 12px rgba(60,15,0,.5)}
+.mk__cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:clamp(2rem,5vw,3.4rem)}
+.mk-card{position:relative;overflow:hidden;min-height:250px;padding:1.6rem;border-radius:30px;background:linear-gradient(180deg,#fff,var(--orange-tint));border:1.5px solid var(--orange-soft);display:flex;flex-direction:column;justify-content:flex-end;transition:transform .4s var(--ease),border-color .3s,box-shadow .4s}
+.mk-card:hover{transform:translateY(-6px);border-color:var(--orange);box-shadow:0 28px 50px -28px rgba(255,107,0,.6)}
+.mk-card__code{position:absolute;right:1rem;top:-.3rem;font:800 clamp(5rem,9vw,7.5rem)/1 var(--f-display);letter-spacing:-.06em;color:var(--orange-soft);pointer-events:none;transition:color .3s,transform .5s var(--ease)}
+.mk-card:hover .mk-card__code{color:#FFD1AD;transform:translateY(6px) rotate(-3deg)}
+.mk-card__tag{position:absolute;left:1.6rem;top:1.5rem;display:inline-flex;align-items:center;gap:.45rem;padding:.35rem .8rem;border-radius:999px;background:var(--orange);color:#fff;font:700 .66rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase}
+.mk-card__tag i{width:7px;height:7px;border-radius:50%;background:#fff;animation:edPing 2s infinite}
+.mk-card h3{position:relative;font-size:clamp(1.7rem,2.6vw,2.2rem);letter-spacing:-.03em}
+.mk-card p{position:relative;margin-top:.5rem;color:var(--muted);max-width:30ch}
+.mk__more{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem 1.2rem;margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.mk__more>span{font:600 .78rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mk__more ul,.sea-strip__chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.mk__more li,.sea-strip__chips li{padding:.4rem .95rem;border-radius:999px;border:1px solid var(--orange-soft);background:#fff;font-weight:600;font-size:.9rem;color:var(--ink);transition:background .25s,color .25s,border-color .25s}
+.mk__more li:hover,.sea-strip__chips li:hover{background:var(--orange);border-color:var(--orange);color:#fff}
+.sea-strip__chips li.on{background:var(--orange);border-color:var(--orange);color:#fff}
+.sea-strip{padding-block:clamp(2.2rem,5vw,3.6rem);background:var(--orange-tint);border-block:1px solid var(--orange-soft)}
+.sea-strip__chips{margin-top:1rem}
+html[lang="my"] .mk__eyebrow,html[lang="my"] .mk__more>span,html[lang="my"] .mk-card__tag{font-family:var(--f-body);letter-spacing:0;text-transform:none;font-size:.95rem}
+html[lang="my"] .mk h2{line-height:1.3}
+@media (max-width:900px){.mk__top{grid-template-columns:1fr}.mk__cards{grid-template-columns:1fr}.mk-card{min-height:200px}}
+@media (max-width:520px){.seapin:not(.seapin--main) b{display:none}.seamap{border-radius:28px;min-height:280px}}
+@media (prefers-reduced-motion:reduce){.seamap__lines path,.seapin--main i::after,.mk__eyebrow i,.mk-card__tag i{animation:none}}
+.sp-art svg.tile__art{fill:initial;stroke:none;stroke-width:1}
