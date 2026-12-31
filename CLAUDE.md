@@ -3,7 +3,7 @@
 Static multi-page site, deployed by Cloudflare Pages straight from this repo (no build step on Cloudflare).
 
 ## How it is organised
-- `src/services.json`  Text of the 9 service pages, English (`en`) and Burmese (`my`). One source for tiles, pages, footer and the contact form.
+- `src/services.json`  Text of the 8 service pages, English (`en`) and Burmese (`my`). One source for tiles, pages, footer and the contact form.
 - `src/site.js`        All behaviour: EN/Burmese switch (the `MY` object holds Burmese for the static text), hero video loader, logo loader, contact form, API sample.
 - `src/style.css`      All styling. Orange #FF6B00 and white. Fully responsive.
 - `build.py`           Generates `index.html` and `services/*.html` (each file is self-contained: CSS and JS are inlined).

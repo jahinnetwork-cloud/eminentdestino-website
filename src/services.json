@@ -280,96 +280,6 @@
     }
   },
   {
-    "id": "vevo",
-    "extra": "",
-    "en": {
-      "t": "VEVO Video Distribution",
-      "tag": "Get your music videos onto VEVO and global video platforms.",
-      "p": "Deliver your music videos to VEVO and other premium video destinations, with proper rights administration and quality checks.",
-      "for": "Artists and labels with professional music videos.",
-      "b": [
-        "VEVO channel delivery and management",
-        "Video quality and metadata checks",
-        "Rights administration",
-        "Performance and revenue reporting"
-      ],
-      "s": [
-        "Send your final video files and metadata.",
-        "We run quality and rights checks, then deliver.",
-        "Follow views and revenue in your reports."
-      ],
-      "detailTitle": "Give your music video a release of its own.",
-      "detailIntro": "A finished music video needs a delivery plan as well as a creative vision. Video distribution brings together the master file, artist identity, credits and rights information for review by the destination. EDO helps artists and labels prepare those materials and coordinate a professional video release.",
-      "focus": [
-        "Technical preparation",
-        "File quality, artwork and metadata need to work together. We review the supplied materials and flag corrections before delivery so avoidable format issues do not become last-minute surprises.",
-        "Artist and channel coordination",
-        "Consistent artist naming and channel information help place a release in the right context. Tell us whether you already have a VEVO presence so the delivery plan reflects your current setup.",
-        "Rights and release support",
-        "Video rights can include the recording, composition and visual material. Clear permissions help support delivery, while reporting and release follow-up provide a route for operational questions."
-      ],
-      "whyTitle": "Why plan your video release with EDO?",
-      "why": "EDO connects video delivery with the broader music release. You can discuss the audio release, publishing needs and rights information with the same team rather than organize each part without context. When comparing video partners, look for a clear review process, realistic scheduling and an explanation of what reporting is available.",
-      "prepare": [
-        "Your final video master and proposed release date.",
-        "Artist details, title, credits and artwork.",
-        "Permissions for the recording, composition and visual material.",
-        "Existing channel links and any previous delivery arrangements."
-      ],
-      "faq": [
-        "Does delivery guarantee VEVO acceptance?",
-        "No. Destination requirements and review still apply. We check the material and discuss the delivery route, but final acceptance remains with the destination.",
-        "Can you produce the video too?",
-        "Music video production is a separate EDO service. Tell us if you need help from the creative brief through the final edit as well as distribution.",
-        "Will a VEVO release guarantee more views?",
-        "No view count or promotional placement is guaranteed. A release plan should include your own audience communication and promotion alongside delivery."
-      ]
-    },
-    "my": {
-      "t": "VEVO ဗီဒီယို ဖြန့်ချိရေး",
-      "tag": "သင့်ဂီတဗီဒီယိုများကို VEVO နှင့် ကမ္ဘာ့ဗီဒီယိုပလက်ဖောင်းများသို့ ရောက်ရှိစေပါ။",
-      "p": "သင့်ဂီတဗီဒီယိုများကို VEVO နှင့် အခြားအဆင့်မြင့် ဗီဒီယိုပလက်ဖောင်းများသို့ မူပိုင်ခွင့်စီမံမှုနှင့် အရည်အသွေးစစ်ဆေးမှုများဖြင့် ပို့ဆောင်ပေးပါသည်။",
-      "for": "ပရော်ဖက်ရှင်နယ် ဂီတဗီဒီယိုများရှိသော အနုပညာရှင်များနှင့် Label များ။",
-      "b": [
-        "VEVO ချန်နယ် ပို့ဆောင်ခြင်းနှင့် စီမံခန့်ခွဲခြင်း",
-        "ဗီဒီယိုအရည်အသွေးနှင့် metadata စစ်ဆေးခြင်း",
-        "မူပိုင်ခွင့် စီမံခန့်ခွဲခြင်း",
-        "စွမ်းဆောင်ရည်နှင့် ဝင်ငွေ အစီရင်ခံခြင်း"
-      ],
-      "s": [
-        "နောက်ဆုံးဗီဒီယိုဖိုင်များနှင့် metadata ကို ပို့ပေးပါ။",
-        "အရည်အသွေးနှင့် မူပိုင်ခွင့်စစ်ဆေးပြီး ပို့ဆောင်ပေးပါသည်။",
-        "သင့်အစီရင်ခံစာတွင် ကြည့်ရှုမှုနှင့် ဝင်ငွေကို ခြေရာခံနိုင်ပါသည်။"
-      ],
-      "detailTitle": "သင့်ဂီတဗီဒီယိုအတွက် သီးခြားထုတ်ဝေမှုအစီအစဉ်။",
-      "detailIntro": "ပြီးစီးသောဂီတဗီဒီယိုတွင် ဖန်တီးမှုအပြင် ပို့ဆောင်မည့်အစီအစဉ်လည်း လိုအပ်ပါသည်။ ဗီဒီယိုဖြန့်ချိရေးသည် နောက်ဆုံးဖိုင်၊ အနုပညာရှင်အချက်အလက်၊ ဖန်တီးသူစာရင်းနှင့် မူပိုင်ခွင့်ကို ပလက်ဖောင်းစစ်ဆေးရန် စုစည်းပေးပါသည်။ EDO က ထိုပစ္စည်းများကို ပြင်ဆင်၍ ထုတ်ဝေမှုကို ညှိနှိုင်းပေးပါသည်။",
-      "focus": [
-        "နည်းပညာပိုင်း ပြင်ဆင်မှု",
-        "ဖိုင်အရည်အသွေး၊ artwork နှင့် metadata ကို အတူစစ်ဆေးပါသည်။ ပို့ဆောင်မီ ပြင်ဆင်ရန်လိုအပ်ချက်များကို အသိပေး၍ နောက်ဆုံးအချိန်တွင် ဖိုင်ပြဿနာများ မဖြစ်စေရန် ကူညီပါသည်။",
-        "အနုပညာရှင်နှင့် ချန်နယ်ညှိနှိုင်းမှု",
-        "အမည်နှင့် ချန်နယ်အချက်အလက် တစ်သမတ်တည်းဖြစ်မှုက မှန်ကန်သောနေရာသို့ ပို့ဆောင်ရန် အထောက်အကူဖြစ်သည်။ VEVO ချန်နယ်ရှိပြီးဖြစ်ပါက ကြိုတင်ပြောပြပါ။",
-        "မူပိုင်ခွင့်နှင့် ထုတ်ဝေမှုပံ့ပိုးမှု",
-        "ဗီဒီယိုတွင် အသံသွင်းလက်ရာ၊ တေးသွားနှင့် ရုပ်ပုံဆိုင်ရာခွင့်ပြုချက်များ ပါဝင်နိုင်ပါသည်။ ခွင့်ပြုချက်ရှင်းလင်းမှုက ပို့ဆောင်မှုကို ကူညီပြီး ရှင်းတမ်းနှင့် နောက်ဆက်တွဲမေးခွန်းများကို ဆွေးနွေးနိုင်ပါသည်။"
-      ],
-      "whyTitle": "EDO နှင့် ဗီဒီယိုထုတ်ဝေမှုကို ဘာကြောင့် စီစဉ်သင့်သလဲ။",
-      "why": "EDO က ဗီဒီယိုပို့ဆောင်မှုကို ဂီတထုတ်ဝေမှုတစ်ခုလုံးနှင့် ချိတ်ဆက်ပေးပါသည်။ အသံဖိုင်ထုတ်ဝေမှု၊ publishing နှင့် မူပိုင်ခွင့်တို့ကို တူညီသောအဖွဲ့နှင့် ဆွေးနွေးနိုင်ပါသည်။ မိတ်ဖက်ရွေးချယ်ရာတွင် စစ်ဆေးမှုလုပ်ငန်းစဉ်၊ လက်တွေ့ကျသောအချိန်ဇယားနှင့် ရရှိနိုင်သောအစီရင်ခံစာကိုပါ ထည့်သွင်းစဉ်းစားပါ။",
-      "prepare": [
-        "နောက်ဆုံးဗီဒီယိုဖိုင်နှင့် ရည်ရွယ်ထားသောထုတ်ဝေရက်။",
-        "အနုပညာရှင်အချက်အလက်၊ အမည်၊ ဖန်တီးသူစာရင်းနှင့် artwork။",
-        "အသံ၊ တေးသွားနှင့် ရုပ်ပုံအသုံးပြုခွင့်များ။",
-        "ရှိပြီးသားချန်နယ်လင့်ခ်နှင့် ယခင်ပို့ဆောင်မှုအစီအစဉ်များ။"
-      ],
-      "faq": [
-        "VEVO လက်ခံမည်ဟု အာမခံပါသလား။",
-        "မအာမခံပါ။ ပလက်ဖောင်းသတ်မှတ်ချက်နှင့် စစ်ဆေးမှု အကျုံးဝင်ပါသည်။ EDO က ဖိုင်စစ်ဆေး၍ လမ်းကြောင်းဆွေးနွေးပေးပြီး နောက်ဆုံးလက်ခံမှုကို ပလက်ဖောင်းက ဆုံးဖြတ်ပါသည်။",
-        "ဗီဒီယိုကိုပါ ထုတ်လုပ်ပေးနိုင်ပါသလား။",
-        "ဂီတဗီဒီယိုထုတ်လုပ်ရေးသည် EDO ၏ သီးခြားဝန်ဆောင်မှုဖြစ်သည်။ အယူအဆမှ နောက်ဆုံးတည်းဖြတ်မှုအထိ အကူအညီလိုပါက ပြောပြပါ။",
-        "VEVO ထုတ်ဝေမှုက ကြည့်ရှုမှုပိုရမည်လား။",
-        "ကြည့်ရှုမှုအရေအတွက်နှင့် ကြော်ငြာနေရာကို အာမခံခြင်းမရှိပါ။ ပို့ဆောင်မှုနှင့်အတူ သင့်ပရိသတ်ထံ အသိပေးခြင်းနှင့် မိတ်ဆက်ခြင်းကိုပါ စီစဉ်သင့်ပါသည်။"
-      ]
-    }
-  },
-  {
     "id": "facebook",
     "extra": "payout",
     "en": {
@@ -739,7 +649,7 @@
     "en": {
       "t": "Music Video Production",
       "tag": "From first idea to final cut.",
-      "p": "Our team plans, shoots and edits music videos that look great and are ready for YouTube, VEVO and social platforms.",
+      "p": "Our team plans, shoots and edits music videos that look great and are ready for YouTube and social platforms.",
       "for": "Artists and labels who want polished music videos.",
       "b": [
         "Concept, storyboard and planning",
@@ -782,7 +692,7 @@
     "my": {
       "t": "ဂီတဗီဒီယို ထုတ်လုပ်ရေး",
       "tag": "စိတ်ကူးစတင်ချိန်မှ နောက်ဆုံးဗီဒီယိုအထိ။",
-      "p": "ကျွန်ုပ်တို့အဖွဲ့သည် YouTube၊ VEVO နှင့် လူမှုကွန်ရက်ပလက်ဖောင်းများအတွက် အသင့်ဖြစ်သော ဂီတဗီဒီယိုများကို စီစဉ်၊ ရိုက်ကူး၊ တည်းဖြတ်ပေးပါသည်။",
+      "p": "ကျွန်ုပ်တို့အဖွဲ့သည် YouTube နှင့် လူမှုကွန်ရက်ပလက်ဖောင်းများအတွက် အသင့်ဖြစ်သော ဂီတဗီဒီယိုများကို စီစဉ်၊ ရိုက်ကူး၊ တည်းဖြတ်ပေးပါသည်။",
       "for": "ပြည့်စုံလှပသော ဂီတဗီဒီယိုများ လိုချင်သည့် အနုပညာရှင်များနှင့် Label များ။",
       "b": [
         "စိတ်ကူးဖော်ထုတ်ခြင်း၊ Storyboard နှင့် ကြိုတင်စီစဉ်ခြင်း",

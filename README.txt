@@ -1,7 +1,7 @@
 EMINENT DESTINO WEBSITE
 =======================
 index.html              Home page            (generated)
-services/*.html         9 service pages      (generated)
+services/*.html         8 service pages      (generated)
 assets/                 Put logo.png and hero.mp4 here (see assets/README.txt)
 src/                    SOURCE: services.json (service text EN+Burmese), style.css, site.js
 build.py                Regenerates index.html and services/*.html from src/

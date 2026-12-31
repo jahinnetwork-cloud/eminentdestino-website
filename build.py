@@ -24,7 +24,6 @@ ICONS = {
  "youtube-mcn": '<rect x="3" y="5" width="18" height="14" rx="4"/><path d="M10 9.5v5l4.5-2.5z"/>',
  "music-distribution": '<path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>',
  "music-publishing": '<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M8 8h6M8 12h6"/>',
- "vevo": '<rect x="3" y="6" width="13" height="12" rx="3"/><path d="M16 10l5-3v10l-5-3"/>',
  "facebook": '<path d="M4 11v2a1 1 0 0 0 1 1h2l5 4V6L7 10H5a1 1 0 0 0-1 1z"/><path d="M16 9a4 4 0 0 1 0 6"/>',
  "white-label": '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
  "api": '<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/>',
@@ -92,7 +91,7 @@ def footer(home):
           <img class="logo__img" alt="Eminent Destino" referrerpolicy="no-referrer" decoding="async">
           <span class="logo__fb"><b>EDO</b><em>Eminent Destino</em></span>
         </a>
-        <p style="margin-top:1rem;max-width:34ch" data-i18n="ft.line">A joint venture by Eminent and Destino. Built for Southeast Asia's digital creators.</p>
+        <p style="margin-top:1rem;max-width:34ch" data-i18n="ft.line">Eminent Destino is a company built for Southeast Asia's digital creators.</p>
       </div>
       <div>
         <h3 data-i18n="ft.services">Services</h3>
@@ -100,10 +99,12 @@ def footer(home):
       </div>
       <div>
         <h3 data-i18n="ft.offices">Offices</h3>
-        <ul>
-          <li><strong>Eminent</strong><br><span data-i18n="ft.eminent">USA (HQ), UAE, Bangladesh</span></li>
-          <li><strong>Destino</strong><br><span data-i18n="ft.destino">Myanmar</span></li>
-          <li><strong>Eminent Destino</strong><br><span data-i18n="ft.edo">Singapore (HQ), Myanmar</span></li>
+        <ul class="offices">
+          <li><strong data-i18n="c.sg">Singapore</strong> <em data-i18n="gl.hqs">HQ</em></li>
+          <li><strong data-i18n="c.mm">Myanmar</strong></li>
+          <li><strong data-i18n="c.bd">Bangladesh</strong></li>
+          <li><strong data-i18n="c.ae">United Arab Emirates</strong></li>
+          <li><strong data-i18n="c.us">United States</strong></li>
         </ul>
       </div>
       <div>
@@ -143,9 +144,7 @@ def contact(service_page):
           <div><dt>Email</dt><dd><a id="mailLink" href="#"></a></dd></div>
           <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/profile.php?id=61592448591808" target="_blank" rel="noopener noreferrer">Eminent Destino</a></dd></div>
           <div><dt>Telegram</dt><dd><a href="https://t.me/+959674092920" target="_blank" rel="noopener noreferrer">+95 9674092920</a></dd></div>
-          <div><dt data-i18n="ft.eminent.h">Eminent</dt><dd data-i18n="ft.eminent">USA (HQ), UAE, Bangladesh</dd></div>
-          <div><dt>Destino</dt><dd data-i18n="ft.destino">Myanmar</dd></div>
-          <div><dt>Eminent Destino</dt><dd data-i18n="ft.edo">Singapore (HQ), Myanmar</dd></div>
+          <div><dt data-i18n="ft.offices">Offices</dt><dd data-i18n="ft.edo">Singapore (HQ), Myanmar, Bangladesh, United Arab Emirates, United States</dd></div>
         </dl>
       </div>
       <form class="form" id="form" novalidate data-reveal style="--d:.12s">
@@ -185,7 +184,7 @@ FLOW = '''
         <div class="link" aria-hidden="true"></div>
         <div class="node">
           <h3 data-i18n="flow.dest">Global destinations</h3>
-          <ul class="dests"><li>YouTube</li><li>Facebook</li><li>VEVO</li><li data-i18n="flow.d3">Music platforms</li><li data-i18n="flow.d5">Film &amp; series</li></ul>
+          <ul class="dests"><li>YouTube</li><li>Facebook</li><li data-i18n="flow.d3">Music platforms</li><li data-i18n="flow.d5">Film &amp; series</li></ul>
         </div>
       </div>'''
 
@@ -203,7 +202,7 @@ SITE = "https://www.eminentdestino.com"
 
 def head(title, desc, path, service=None):
     url = SITE + path
-    data = {"@context":"https://schema.org", "@type":"Organization", "name":"Eminent Destino", "alternateName":"EDO", "url":SITE+"/", "logo":SITE+"/assets/logo.jpg", "description":"A Southeast Asia focused joint venture by Eminent and Destino for creators, artists and labels.", "contactPoint":{"@type":"ContactPoint", "email":"info@eminentdestino.com", "contactType":"customer support", "availableLanguage":["English","Burmese"]}}
+    data = {"@context":"https://schema.org", "@type":"Organization", "name":"Eminent Destino", "alternateName":"EDO", "url":SITE+"/", "logo":SITE+"/assets/logo.jpg", "description":"A Southeast Asia focused company for creators, artists and labels.", "contactPoint":{"@type":"ContactPoint", "email":"info@eminentdestino.com", "contactType":"customer support", "availableLanguage":["English","Burmese"]}}
     if service:
         data = {"@context":"https://schema.org", "@type":"Service", "name":service["en"]["t"], "description":desc, "url":url, "provider":{"@type":"Organization", "name":"Eminent Destino", "url":SITE+"/"}, "areaServed":[{"@type":"Country", "name":"Singapore"}, {"@type":"Country", "name":"Myanmar"}, {"@type":"Country", "name":"Thailand"}, {"@type":"AdministrativeArea", "name":"Southeast Asia"}]}
     return f'''<!DOCTYPE html>
@@ -258,8 +257,8 @@ def tiles():
     for i, s in enumerate(SERVICES):
         cls = "tile"
         if i == 0: cls += " tile--hot"
-        if i in (5, 6): cls += " tile--soft tile--half"
-        if i in (7, 8): cls += " tile--half"
+        if i in (4, 5): cls += " tile--soft tile--half"
+        if i in (2, 3, 6, 7): cls += " tile--half"
         who = f'<span class="who" data-s="{s["id"]}|who">{esc(s["en"]["who"])}</span>' if "who" in s["en"] else ""
         out.append(f'''
         <a class="{cls}" href="services/{s["id"]}.html" data-tilt data-reveal style="--d:{(i%3)*0.08:.2f}s">
@@ -559,30 +558,32 @@ def home_main():
     <div class="wrap">
       <div class="about">
         <div data-reveal>
-          <h2 data-i18n="about.title">Two companies. One platform for Southeast Asia.</h2>
-          <p data-i18n="about.p">In 2026, Eminent and Destino joined forces to create Eminent Destino: a platform built to give Southeast Asia's creators a better service than the options available today.</p>
-          <div class="eq" aria-label="Eminent plus Destino equals EDO"><b>Eminent</b><span>×</span><b>Destino</b><span>=</span><b class="edo">EDO</b></div>
+          <h2 data-i18n="about.title">One company. One platform for Southeast Asia.</h2>
+          <p data-i18n="about.p">Eminent Destino is a company built to give creators, artists and labels across Southeast Asia a better service than the options available today.</p>
           {art.MAP}
         </div>
         <div class="stats" data-reveal style="--d:.15s">
-          <div class="stat"><b data-count="9">0</b><span data-i18n="stat.1">Services</span></div>
+          <div class="stat"><b data-count="8">0</b><span data-i18n="stat.1">Services</span></div>
           <div class="stat"><b data-count="5">0</b><span data-i18n="stat.2">Payout methods</span></div>
           <div class="stat"><b class="sm">SGD + USD</b><span data-i18n="stat.3">Payout currencies</span></div>
           <div class="stat"><b class="sm" data-i18n="stat.4v">Monthly</b><span data-i18n="stat.4">Payout cycle</span></div>
         </div>
       </div>
-      <div class="ents">
-        <article class="ent ent--a" data-reveal>
-          {art.BADGE_A}
-          <h3>Eminent</h3>
-          <p data-i18n="ent.a">A music distribution and YouTube MCN company based in the USA, with offices in the UAE and Bangladesh.</p>
-          <ul class="tags"><li data-i18n="loc.usa">USA (HQ)</li><li data-i18n="loc.uae">UAE</li><li data-i18n="loc.bd">Bangladesh</li></ul>
+      <div class="glance">
+        <article class="glance__i" data-reveal>
+          <span class="glance__code" aria-hidden="true">SG</span>
+          <small data-i18n="gl.hq">Headquarters</small>
+          <strong data-i18n="c.sg">Singapore</strong>
         </article>
-        <article class="ent ent--b" data-reveal style="--d:.1s">
-          {art.BADGE_B}
-          <h3>Destino</h3>
-          <p data-i18n="ent.b">A Myanmar-based label and music distribution company with strong knowledge of the local market.</p>
-          <ul class="tags"><li data-i18n="loc.mm">Myanmar</li></ul>
+        <article class="glance__i" data-reveal style="--d:.1s">
+          <span class="glance__code" aria-hidden="true">MM</span>
+          <small data-i18n="gl.offices">Offices</small>
+          <strong data-i18n="gl.offices.v">Myanmar · Bangladesh · UAE · USA</strong>
+        </article>
+        <article class="glance__i glance__i--hot" data-reveal style="--d:.2s">
+          <span class="glance__code" aria-hidden="true">SEA</span>
+          <small data-i18n="gl.focus">Main focus</small>
+          <strong data-i18n="gl.focus.v">Singapore · Myanmar · Thailand</strong>
         </article>
       </div>
     </div>
@@ -593,7 +594,7 @@ def home_main():
     <div class="wrap">
       <div class="svc-head" data-reveal>
         <h2 data-i18n="svc.title">Everything your music and channels need.</h2>
-        <p data-i18n="svc.sub">Nine services, one partner. Open any service to see how it works.</p>
+        <p data-i18n="svc.sub">Eight services, one partner. Open any service to see how it works.</p>
       </div>
       <div class="explorer" data-reveal>
         <div class="explorer__intro"><p data-i18n="explore.label">FIND YOUR STARTING POINT</p><h3 data-i18n="explore.title">What do you need help with?</h3></div>
@@ -858,7 +859,7 @@ def write_once(path, text):
         open(path, "w", encoding="utf-8").write(text)
 
 home_title = "Eminent Destino | Southeast Asia Creator, Music & B2B Services"
-home_desc = "Southeast Asia creator services (Singapore, Myanmar, Thailand and more): YouTube and Facebook monetization, music distribution and publishing, copyright protection, VEVO, video production, white-label platforms and API services."
+home_desc = "Southeast Asia creator services (Singapore, Myanmar, Thailand and more): YouTube and Facebook monetization, music distribution and publishing, copyright protection, video production, white-label platforms and API services."
 open(f"{OUT}/index.html", "w", encoding="utf-8").write(page(home_title, home_desc, "", "home", True, home_main()))
 
 for i, s in enumerate(SERVICES):
@@ -903,7 +904,7 @@ Optional WebM:
 write_once(f"{OUT}/README.txt", """EMINENT DESTINO WEBSITE
 =======================
 index.html              Home page            (generated)
-services/*.html         9 service pages      (generated)
+services/*.html         8 service pages      (generated)
 assets/                 Put logo.png and hero.mp4 here (see assets/README.txt)
 src/                    SOURCE: services.json (service text EN+Burmese), style.css, site.js
 build.py                Regenerates index.html and services/*.html from src/
@@ -943,7 +944,7 @@ write_once(f"{OUT}/CLAUDE.md", """# Eminent Destino (EDO) website
 Static multi-page site, deployed by Cloudflare Pages straight from this repo (no build step on Cloudflare).
 
 ## How it is organised
-- `src/services.json`  Text of the 9 service pages, English (`en`) and Burmese (`my`). One source for tiles, pages, footer and the contact form.
+- `src/services.json`  Text of the 8 service pages, English (`en`) and Burmese (`my`). One source for tiles, pages, footer and the contact form.
 - `src/site.js`        All behaviour: EN/Burmese switch (the `MY` object holds Burmese for the static text), hero video loader, logo loader, contact form, API sample.
 - `src/style.css`      All styling. Orange #FF6B00 and white. Fully responsive.
 - `build.py`           Generates `index.html` and `services/*.html` (each file is self-contained: CSS and JS are inlined).
