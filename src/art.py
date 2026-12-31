@@ -101,11 +101,22 @@ SERVICE_ART = {
   <path class="s1" d="M108 24c13 0 13 7 13 16v10c0 7 5 11 11 11-6 0-11 4-11 11v10c0 9 0 16-13 16" stroke-width="7"/>
   <circle class="a2 an-dot" cx="64" cy="65" r="6"/><circle class="a1 an-dot an-d1" cx="80" cy="65" r="6"/><circle class="a4 an-dot an-d2" cx="96" cy="65" r="6"/>
   <rect class="a3" x="28" y="108" width="104" height="8" rx="4"/><rect class="a1 an-load" x="28" y="108" width="104" height="8" rx="4"/>"""),
+"funding": _a("""
+  <g class="an-bar"><rect class="a3" x="18" y="78" width="34" height="34" rx="8"/><ellipse class="a1" cx="35" cy="78" rx="17" ry="6"/><ellipse class="a2" cx="35" cy="92" rx="17" ry="6" opacity=".7"/></g>
+  <g class="an-bar an-d1"><rect class="a3" x="62" y="56" width="34" height="56" rx="8"/><ellipse class="a1" cx="79" cy="56" rx="17" ry="6"/><ellipse class="a2" cx="79" cy="72" rx="17" ry="6" opacity=".7"/><ellipse class="a2" cx="79" cy="90" rx="17" ry="6" opacity=".7"/></g>
+  <g class="an-bar an-d2"><rect class="a3" x="106" y="32" width="34" height="80" rx="8"/><ellipse class="a1" cx="123" cy="32" rx="17" ry="6"/><ellipse class="a2" cx="123" cy="50" rx="17" ry="6" opacity=".7"/><ellipse class="a2" cx="123" cy="68" rx="17" ry="6" opacity=".7"/><ellipse class="a2" cx="123" cy="86" rx="17" ry="6" opacity=".7"/></g>
+  <path class="s4 an-dot" d="M20 52c30-6 52-18 70-38" stroke-width="3.5"/><path class="s4 an-dot" d="M76 12l14 2-4 14" stroke-width="3.5"/>"""),
 "copyright": _a("""
   <circle class="s1 an-ping" cx="80" cy="64" r="48" stroke-width="2"/>
   <path class="a3 s1" d="M80 8l42 14v32c0 30-19 48-42 58-23-10-42-28-42-58V22z" stroke-width="5"/>
   <circle class="s1" cx="80" cy="60" r="20" stroke-width="4"/><path class="s1" d="M88 51a12 12 0 1 0 0 18" stroke-width="4.5"/>
   <circle class="a1 an-pop" cx="126" cy="104" r="16"/><path class="s0 an-check" d="M118 104l6 6 11-12" stroke-width="4.5"/>"""),
+"film-protection": _a("""
+  <rect class="a4" x="14" y="20" width="108" height="76" rx="12"/>
+  <g class="an-scan"><rect class="a1" x="14" y="20" width="26" height="76" opacity=".3"/></g>
+  <path class="a0" d="M22 28h6v6h-6zM22 44h6v6h-6zM22 60h6v6h-6zM22 76h6v6h-6zM108 28h6v6h-6zM108 44h6v6h-6zM108 60h6v6h-6zM108 76h6v6h-6z" opacity=".5"/>
+  <circle class="a1 an-pulse" cx="68" cy="58" r="20"/><path class="a0" d="M62 48v20l17-10z"/>
+  <g class="an-pop"><path class="a1" d="M126 52l24 9v18c0 17-10 27-24 33-14-6-24-16-24-33V61z"/><path class="s0 an-check" d="M115 82l8 8 14-16" stroke-width="5"/></g>"""),
 "video-production": _a("""
   <rect class="a4" x="22" y="56" width="116" height="64" rx="10"/>
   <g class="an-clap"><rect class="a1" x="22" y="30" width="116" height="24" rx="6"/>
@@ -155,3 +166,20 @@ APPLY_ART = _svg("ac__art", "0 0 240 190", f"""
   <g class="an-float an-d3"><path d="M214 118 156 142l22 8 8 22 10-18z" fill="{W}"/><path d="M214 118 178 150l-4 16 12-16z" fill="{OS}"/></g>
   <path class="an-spark" d="M26 52l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="{W}"/>
   <path class="an-spark an-d2" d="M30 128l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z" fill="#FFE1C7"/>""")
+
+
+# ---- partner "custom rates" card art
+RATE_ART = _a("""
+  <rect class="a3" x="14" y="26" width="132" height="10" rx="5"/><rect class="a1 an-knob" x="22" y="20" width="22" height="22" rx="11"/>
+  <rect class="a3" x="14" y="62" width="132" height="10" rx="5"/><rect class="a1 an-knob an-d1" x="60" y="56" width="22" height="22" rx="11"/>
+  <rect class="a3" x="14" y="98" width="132" height="10" rx="5"/><rect class="a1 an-knob an-d2" x="40" y="92" width="22" height="22" rx="11"/>
+  <g class="an-pop"><circle class="a0" cx="136" cy="62" r="0"/></g>""")
+
+# ---- country pages: map pin with ripples and orbiting dots (white, for the orange hero)
+PIN = _svg("cty-pin", "0 0 300 280", """
+  <ellipse cx="150" cy="238" rx="92" ry="14" fill="#000" opacity=".16"/>
+  <circle class="an-ping" cx="150" cy="232" r="70" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle class="an-ping an-d2" cx="150" cy="232" r="104" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>
+  <g class="an-orbit" style="transform-origin:150px 232px"><circle cx="150" cy="232" r="120" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-dasharray="3 9"/><circle cx="270" cy="232" r="9" fill="#fff"/></g>
+  <g class="an-float"><path d="M150 18c-38 0-68 29-68 66 0 50 68 124 68 124s68-74 68-124c0-37-30-66-68-66z" fill="#fff"/><circle cx="150" cy="84" r="27" fill="#E04E00"/><circle cx="150" cy="84" r="11" fill="#fff"/></g>
+  <path class="an-spark" d="M48 70l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#fff"/><path class="an-spark an-d2" d="M250 40l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#FFE1C7"/>""")

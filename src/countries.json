@@ -1,0 +1,135 @@
+[
+  {
+    "id": "country-myanmar", "slug": "myanmar", "code": "MM", "cid": "mm",
+    "en": {
+      "t": "Eminent Destino in Myanmar",
+      "tag": "We operate in Myanmar with our own office, and we pay Myanmar creators in Kyat and crypto.",
+      "p": "Eminent Destino has operations in Myanmar. Through our local office we work with creators, artists, labels and partners on YouTube MCN, music distribution, publishing, copyright protection and more.",
+      "b": [
+        "Local office and operations in Myanmar",
+        "YouTube MCN and Facebook Page management for Myanmar creators",
+        "Music distribution, publishing and copyright protection",
+        "White label and API partnerships for Myanmar companies"
+      ],
+      "pay_p": "Myanmar creators and partners are paid in Kyat (MMK), and crypto payments are available too.",
+      "cur": ["Kyat (MMK)", "Crypto"], "meth": ["KBZ Pay", "Crypto"],
+      "via_t": "How Myanmar payments are provided",
+      "via_p": "Payments for Myanmar are provided through our United Arab Emirates branch. They are not provided through any other country's branch.",
+      "n": [
+        "Myanmar payments are made only through our United Arab Emirates branch, never through our Singapore headquarters or any other branch.",
+        "Payout currency and method are confirmed during onboarding. Availability depends on identity verification and compliance checks.",
+        "Where a conversion applies, the exchange rate is shown before every payout.",
+        "Any personal or local taxes remain your responsibility.",
+        "We can't promise approval or earnings where platform policy does not allow it."
+      ]
+    },
+    "my": {
+      "t": "မြန်မာနိုင်ငံရှိ Eminent Destino",
+      "tag": "မြန်မာနိုင်ငံတွင် ကျွန်ုပ်တို့၏ ကိုယ်ပိုင်ရုံးဖြင့် လုပ်ကိုင်နေပြီး မြန်မာဖန်တီးသူများကို ကျပ်နှင့် ခရစ်ပ်တိုဖြင့် ငွေပေးချေပါသည်။",
+      "p": "Eminent Destino သည် မြန်မာနိုင်ငံတွင် လုပ်ငန်းလည်ပတ်မှုများ ရှိပါသည်။ ကျွန်ုပ်တို့၏ ဒေသခံရုံးမှတစ်ဆင့် YouTube MCN၊ ဂီတဖြန့်ချိရေး၊ ဂီတထုတ်ဝေရေး၊ မူပိုင်ခွင့်ကာကွယ်ရေးနှင့် အခြားဝန်ဆောင်မှုများအတွက် ဖန်တီးသူများ၊ အနုပညာရှင်များ၊ Label များနှင့် မိတ်ဖက်များနှင့် လုပ်ကိုင်ပါသည်။",
+      "b": [
+        "မြန်မာနိုင်ငံတွင် ဒေသခံရုံးနှင့် လုပ်ငန်းလည်ပတ်မှု",
+        "မြန်မာဖန်တီးသူများအတွက် YouTube MCN နှင့် Facebook Page စီမံခန့်ခွဲမှု",
+        "ဂီတဖြန့်ချိရေး၊ ဂီတထုတ်ဝေရေးနှင့် မူပိုင်ခွင့်ကာကွယ်ရေး",
+        "မြန်မာကုမ္ပဏီများအတွက် White label နှင့် API မိတ်ဖက်လုပ်ငန်း"
+      ],
+      "pay_p": "မြန်မာဖန်တီးသူများနှင့် မိတ်ဖက်များကို ကျပ် (MMK) ဖြင့် ငွေပေးချေပြီး ခရစ်ပ်တိုဖြင့် ငွေပေးချေမှုလည်း ရရှိနိုင်ပါသည်။",
+      "cur": ["ကျပ် (MMK)", "ခရစ်ပ်တို"], "meth": ["KBZ Pay", "ခရစ်ပ်တို"],
+      "via_t": "မြန်မာနိုင်ငံ ငွေပေးချေမှုကို ဘယ်လိုပံ့ပိုးသလဲ",
+      "via_p": "မြန်မာနိုင်ငံအတွက် ငွေပေးချေမှုများကို ကျွန်ုပ်တို့၏ ယူနိုက်တက်အာရပ်အမီးရိတ်စ် ဘရန့်ချ်မှတစ်ဆင့် ပံ့ပိုးပေးပါသည်။ အခြားနိုင်ငံ၏ ဘရန့်ချ်မှတစ်ဆင့် မပံ့ပိုးပါ။",
+      "n": [
+        "မြန်မာနိုင်ငံ ငွေပေးချေမှုများကို ကျွန်ုပ်တို့၏ ယူနိုက်တက်အာရပ်အမီးရိတ်စ် ဘရန့်ချ်မှသာ ပြုလုပ်ပြီး ကျွန်ုပ်တို့၏ စင်ကာပူဌာနချုပ် သို့မဟုတ် အခြားဘရန့်ချ်မှတစ်ဆင့် မပြုလုပ်ပါ။",
+        "ငွေထုတ်ယူမည့် ငွေကြေးနှင့် နည်းလမ်းကို စတင်ချိတ်ဆက်စဉ်တွင် အတည်ပြုပါသည်။ ရရှိနိုင်မှုသည် အထောက်အထားစစ်ဆေးမှုနှင့် စည်းမျဉ်းလိုက်နာမှု စစ်ဆေးမှုများအပေါ် မူတည်ပါသည်။",
+        "ငွေလဲလှယ်ရန် လိုအပ်ပါက ငွေမပေးချေမီ ငွေလဲနှုန်းကို ကြိုတင်ပြသပါသည်။",
+        "ကိုယ်ရေးကိုယ်တာ သို့မဟုတ် ဒေသဆိုင်ရာ အခွန်များသည် သင့်တာဝန်အဖြစ် ဆက်လက်ရှိပါသည်။",
+        "ပလက်ဖောင်းမူဝါဒက ခွင့်မပြုသည့်နေရာတွင် အတည်ပြုချက် သို့မဟုတ် ဝင်ငွေကို အာမခံ၍ မရပါ။"
+      ]
+    }
+  },
+  {
+    "id": "country-singapore", "slug": "singapore", "code": "SG", "cid": "sg",
+    "en": {
+      "t": "Eminent Destino in Singapore",
+      "tag": "Our headquarters and regional hub, serving creators, labels and companies in Singapore.",
+      "p": "Eminent Destino PTE. LTD. is headquartered in Singapore. We work with creators, artists, labels and companies here across YouTube MCN, music distribution, publishing, copyright protection, white label and API services.",
+      "b": [
+        "Headquarters of Eminent Destino PTE. LTD.",
+        "YouTube MCN, music distribution and publishing",
+        "White label and API services for Singapore companies",
+        "Data protection contact under Singapore's PDPA"
+      ],
+      "pay_p": "Singapore creators and partners are paid monthly in SGD, with USD, EUR and GBP also available.",
+      "cur": ["SGD", "USD", "EUR", "GBP"],
+      "meth": ["Bank transfer", "PayNow", "GrabPay", "Payoneer", "PayPal", "Crypto"],
+      "n": [
+        "Payments for Myanmar creators are not processed through Singapore. They are provided through our United Arab Emirates branch.",
+        "Monthly payouts come with clear statements, and the exchange rate is shown before every payout.",
+        "Our Data Protection Officer's contact details are published on our Singapore Data Protection page.",
+        "Any personal or local taxes remain your responsibility.",
+        "We can't promise approval or earnings where platform policy does not allow it."
+      ]
+    },
+    "my": {
+      "t": "စင်ကာပူရှိ Eminent Destino",
+      "tag": "ကျွန်ုပ်တို့၏ ဌာနချုပ်နှင့် ဒေသတွင်း ဗဟိုဌာန ဖြစ်ပြီး စင်ကာပူရှိ ဖန်တီးသူများ၊ Label များနှင့် ကုမ္ပဏီများကို ဝန်ဆောင်မှုပေးပါသည်။",
+      "p": "Eminent Destino PTE. LTD. ၏ ဌာနချုပ်သည် စင်ကာပူတွင် ရှိပါသည်။ YouTube MCN၊ ဂီတဖြန့်ချိရေး၊ ဂီတထုတ်ဝေရေး၊ မူပိုင်ခွင့်ကာကွယ်ရေး၊ White label နှင့် API ဝန်ဆောင်မှုများတွင် ဤနေရာရှိ ဖန်တီးသူများ၊ အနုပညာရှင်များ၊ Label များနှင့် ကုမ္ပဏီများနှင့် လုပ်ကိုင်ပါသည်။",
+      "b": [
+        "Eminent Destino PTE. LTD. ၏ ဌာနချုပ်",
+        "YouTube MCN၊ ဂီတဖြန့်ချိရေးနှင့် ဂီတထုတ်ဝေရေး",
+        "စင်ကာပူကုမ္ပဏီများအတွက် White label နှင့် API ဝန်ဆောင်မှုများ",
+        "စင်ကာပူ PDPA အရ ဒေတာကာကွယ်ရေး ဆက်သွယ်ရန်"
+      ],
+      "pay_p": "စင်ကာပူရှိ ဖန်တီးသူများနှင့် မိတ်ဖက်များကို လစဉ် SGD ဖြင့် ငွေပေးချေပြီး USD၊ EUR နှင့် GBP လည်း ရရှိနိုင်ပါသည်။",
+      "cur": ["SGD", "USD", "EUR", "GBP"],
+      "meth": ["ဘဏ်လွှဲပြောင်းမှု", "PayNow", "GrabPay", "Payoneer", "PayPal", "ခရစ်ပ်တို"],
+      "n": [
+        "မြန်မာဖန်တီးသူများအတွက် ငွေပေးချေမှုများကို စင်ကာပူမှတစ်ဆင့် မလုပ်ဆောင်ပါ။ ကျွန်ုပ်တို့၏ ယူနိုက်တက်အာရပ်အမီးရိတ်စ် ဘရန့်ချ်မှတစ်ဆင့် ပံ့ပိုးပေးပါသည်။",
+        "လစဉ်ငွေပေးချေမှုတွင် ရှင်းလင်းသော ရှင်းတမ်းပါဝင်ပြီး ငွေမပေးချေမီ ငွေလဲနှုန်းကို ပြသပါသည်။",
+        "ကျွန်ုပ်တို့၏ ဒေတာကာကွယ်ရေးအရာရှိ၏ ဆက်သွယ်ရန်အချက်အလက်ကို စင်ကာပူ ဒေတာကာကွယ်ရေး စာမျက်နှာတွင် ဖော်ပြထားပါသည်။",
+        "ကိုယ်ရေးကိုယ်တာ သို့မဟုတ် ဒေသဆိုင်ရာ အခွန်များသည် သင့်တာဝန်အဖြစ် ဆက်လက်ရှိပါသည်။",
+        "ပလက်ဖောင်းမူဝါဒက ခွင့်မပြုသည့်နေရာတွင် အတည်ပြုချက် သို့မဟုတ် ဝင်ငွေကို အာမခံ၍ မရပါ။"
+      ]
+    }
+  },
+  {
+    "id": "country-thailand", "slug": "thailand", "code": "TH", "cid": "th",
+    "en": {
+      "t": "Eminent Destino in Thailand",
+      "tag": "We support creators, artists and companies in Thailand.",
+      "p": "We work with creators, artists, labels and companies in Thailand across YouTube MCN, music distribution, publishing, copyright protection, white label and API services.",
+      "b": [
+        "YouTube MCN and Facebook Page management",
+        "Music distribution, publishing and copyright protection",
+        "White label and API partnerships for Thai companies"
+      ],
+      "pay_p": "Thailand creators and partners are paid in THB, with USD, EUR and GBP also available. The payout method is confirmed during onboarding.",
+      "cur": ["THB", "USD", "EUR", "GBP"],
+      "meth": ["Bank transfer", "Payoneer", "PayPal", "Crypto"],
+      "n": [
+        "Payout currency and method are confirmed during onboarding, subject to verification and compliance checks.",
+        "Where a conversion applies, the exchange rate is shown before every payout.",
+        "Any personal or local taxes remain your responsibility.",
+        "We can't promise approval or earnings where platform policy does not allow it."
+      ]
+    },
+    "my": {
+      "t": "ထိုင်းနိုင်ငံရှိ Eminent Destino",
+      "tag": "ထိုင်းနိုင်ငံရှိ ဖန်တီးသူများ၊ အနုပညာရှင်များနှင့် ကုမ္ပဏီများကို ပံ့ပိုးပေးပါသည်။",
+      "p": "YouTube MCN၊ ဂီတဖြန့်ချိရေး၊ ဂီတထုတ်ဝေရေး၊ မူပိုင်ခွင့်ကာကွယ်ရေး၊ White label နှင့် API ဝန်ဆောင်မှုများတွင် ထိုင်းနိုင်ငံရှိ ဖန်တီးသူများ၊ အနုပညာရှင်များ၊ Label များနှင့် ကုမ္ပဏီများနှင့် လုပ်ကိုင်ပါသည်။",
+      "b": [
+        "YouTube MCN နှင့် Facebook Page စီမံခန့်ခွဲမှု",
+        "ဂီတဖြန့်ချိရေး၊ ဂီတထုတ်ဝေရေးနှင့် မူပိုင်ခွင့်ကာကွယ်ရေး",
+        "ထိုင်းကုမ္ပဏီများအတွက် White label နှင့် API မိတ်ဖက်လုပ်ငန်း"
+      ],
+      "pay_p": "ထိုင်းနိုင်ငံရှိ ဖန်တီးသူများနှင့် မိတ်ဖက်များကို THB ဖြင့် ငွေပေးချေပြီး USD၊ EUR နှင့် GBP လည်း ရရှိနိုင်ပါသည်။ ငွေထုတ်နည်းလမ်းကို စတင်ချိတ်ဆက်စဉ်တွင် အတည်ပြုပါသည်။",
+      "cur": ["THB", "USD", "EUR", "GBP"],
+      "meth": ["ဘဏ်လွှဲပြောင်းမှု", "Payoneer", "PayPal", "ခရစ်ပ်တို"],
+      "n": [
+        "ငွေထုတ်ယူမည့် ငွေကြေးနှင့် နည်းလမ်းကို စတင်ချိတ်ဆက်စဉ်တွင် အတည်ပြုပြီး အထောက်အထားစစ်ဆေးမှုနှင့် စည်းမျဉ်းလိုက်နာမှု စစ်ဆေးမှုများအပေါ် မူတည်ပါသည်။",
+        "ငွေလဲလှယ်ရန် လိုအပ်ပါက ငွေမပေးချေမီ ငွေလဲနှုန်းကို ကြိုတင်ပြသပါသည်။",
+        "ကိုယ်ရေးကိုယ်တာ သို့မဟုတ် ဒေသဆိုင်ရာ အခွန်များသည် သင့်တာဝန်အဖြစ် ဆက်လက်ရှိပါသည်။",
+        "ပလက်ဖောင်းမူဝါဒက ခွင့်မပြုသည့်နေရာတွင် အတည်ပြုချက် သို့မဟုတ် ဝင်ငွေကို အာမခံ၍ မရပါ။"
+      ]
+    }
+  }
+]

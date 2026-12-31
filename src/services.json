@@ -11,8 +11,8 @@
         "O&O CMS onboarding after rights and channel operations review",
         "AdSense-related support and YouTube policy guidance",
         "Content ID and rights management through YouTube CMS",
-        "Monthly payments by bank, PayNow, GrabPay, Payoneer or PayPal",
-        "Payouts in SGD or USD, with a dedicated support team"
+        "Monthly payments by bank, KBZ Pay, crypto, PayNow, GrabPay, Payoneer, PayPal and more",
+        "Payouts in SGD, MMK, THB, USD, EUR or GBP, with a dedicated support team"
       ],
       "s": [
         "Send us your channel link and a short introduction.",
@@ -59,8 +59,8 @@
         "မူပိုင်ခွင့်နှင့် ချန်နယ်လုပ်ငန်းများ စစ်ဆေးပြီးနောက် O&O CMS သို့ ချိတ်ဆက်ခြင်း",
         "AdSense ဆိုင်ရာ ပံ့ပိုးမှုနှင့် YouTube မူဝါဒ လမ်းညွှန်မှု",
         "YouTube CMS မှတစ်ဆင့် Content ID နှင့် မူပိုင်ခွင့်စီမံခန့်ခွဲမှု",
-        "ဘဏ်၊ PayNow၊ GrabPay၊ Payoneer သို့မဟုတ် PayPal ဖြင့် လစဉ် ငွေပေးချေမှု",
-        "SGD သို့မဟုတ် USD ဖြင့် ငွေပေးချေမှုနှင့် သီးသန့် ပံ့ပိုးရေးအဖွဲ့"
+        "ဘဏ်၊ KBZ Pay၊ ခရစ်ပ်တို၊ PayNow၊ GrabPay၊ Payoneer၊ PayPal နှင့် အခြားအများအပြားဖြင့် လစဉ် ငွေပေးချေမှု",
+        "SGD၊ MMK၊ THB၊ USD၊ EUR သို့မဟုတ် GBP ဖြင့် ငွေပေးချေမှုနှင့် သီးသန့် ပံ့ပိုးရေးအဖွဲ့"
       ],
       "s": [
         "သင့်ချန်နယ်လင့်ခ်နှင့် အကျဉ်းချုပ် မိတ်ဆက်ချက်ကို ပို့ပေးပါ။",
@@ -96,6 +96,96 @@
         "EDO သည် ချန်နယ်၏ YouTube အကြောင်းအရာအပေါ် စာရွက်စာတမ်းဖြင့် သတ်မှတ်ထားသော သီးသန့်အခွင့်အရေးကို ရရှိပြီး နေ့စဉ်ချန်နယ်လုပ်ငန်းများကို တက်ကြွစွာ စီမံရသည်။ ချိတ်ဆက်မီ စာချုပ်၊ ဝန်ဆောင်ခ၊ တာဝန်နှင့် ထွက်ခွာသည့်လုပ်ငန်းစဉ်ကို ရှင်းပြပါသည်။ ဖိတ်ကြားချက်တစ်ခုတည်းဖြင့် O&O အခြေအနေ မဖြစ်လာပါ။",
         "အခွန် 0% ဆိုသည်မှာ မည်သည့်အခွန်မျှ မရှိနိုင်ဟု ဆိုလိုပါသလား။",
         "မဟုတ်ပါ။ EDO သည် စာချုပ်ပါ ဝန်ဆောင်ဝေစုအပြင် ကိုယ်ပိုင်အခွန်ဖြတ်တောက်မှု ထပ်မထည့်ပါ။ YouTube withholding သို့မဟုတ် အခြားသက်ဆိုင်ရာအခွန်များကြောင့် အတည်ပြုပြီးသော ဝင်ငွေ လျော့နိုင်ပြီး ဖန်တီးသူ၏ ကိုယ်ပိုင်တာဝန်များသည် ၎င်း၏အခြေအနေအပေါ် မူတည်သည်။"
+      ]
+    }
+  },
+  {
+    "id": "facebook",
+    "extra": "payout",
+    "en": {
+      "t": "Facebook Page Management",
+      "tag": "Monetize and protect your Facebook Page.",
+      "p": "Grow and monetize your Facebook Page with EDO. We manage your Page operations, policy compliance and monetization setup through our partner network.",
+      "for": "Creators, media pages, artists and brands with a large Facebook audience.",
+      "b": [
+        "Page operations and policy support",
+        "Rights Manager and copyright protection",
+        "Monetization setup",
+        "Monthly payouts by your preferred method"
+      ],
+      "s": [
+        "Share your Page link and content type.",
+        "We review your Page and set up management and monetization.",
+        "You earn and get paid monthly, with policy support along the way."
+      ],
+      "detailTitle": "Build a Page that is ready for the long term.",
+      "detailIntro": "Page management connects everyday publishing with the less visible work of permissions, rights and monetization readiness. EDO helps creators and media teams review how a Page is operated, understand policy issues and organize the next steps for eligible monetization opportunities.",
+      "focus": [
+        "A review of your starting point",
+        "We look at the Page, the type of content you publish and the issues you are facing. Existing restrictions and ownership questions should be understood before a management or monetization plan is agreed.",
+        "Content and rights support",
+        "Original content and clear permissions are central to a sustainable Page. Where appropriate, we discuss rights management and how to document unauthorized uses for review.",
+        "Operational continuity",
+        "A Page needs ongoing attention after setup. EDO provides a point of contact for policy questions, management coordination and reporting discussions, with the agreed responsibilities made clear at the start."
+      ],
+      "whyTitle": "Why manage your Page with EDO?",
+      "why": "For a creator working across Facebook, YouTube and music releases, separate support conversations can miss the bigger picture. EDO brings these services together with dedicated support and payment coordination. Compare partners on access practices, rights support and reporting clarity, as well as the commercial terms they offer.",
+      "prepare": [
+        "Your Facebook Page link and the type of content you publish.",
+        "A summary of restrictions or monetization messages shown on your Page.",
+        "Information about content ownership and existing management partners.",
+        "Your goals, preferred payment method and authorized business contact."
+      ],
+      "faq": [
+        "Can you guarantee monetization approval?",
+        "No. Availability, eligibility and review depend on Meta and the Page’s circumstances. We assess your setup and support eligible routes; management cannot bypass platform restrictions.",
+        "Do I need to share my personal password?",
+        "Do not send passwords or one-time codes. Any required access should be agreed and provided through appropriate platform roles, with permissions limited to the work involved.",
+        "Can you help with a restricted Page?",
+        "Share the relevant notice and context without sensitive login details. We can review the issue and discuss next steps, but cannot guarantee that Meta will remove a restriction."
+      ]
+    },
+    "my": {
+      "t": "Facebook Page စီမံခန့်ခွဲမှု",
+      "tag": "သင့် Facebook Page မှ ဝင်ငွေရယူပြီး ကာကွယ်ပါ။",
+      "p": "EDO နှင့်အတူ သင့် Facebook Page ကို တိုးတက်စေပြီး ဝင်ငွေရအောင် လုပ်ဆောင်ပါ။ ကျွန်ုပ်တို့က သင့် Page စီမံခန့်ခွဲမှု၊ မူဝါဒလိုက်နာမှုနှင့် ဝင်ငွေရရှိရေး စီစဉ်မှုတို့ကို ကျွန်ုပ်တို့၏ မိတ်ဖက်ကွန်ရက်မှတစ်ဆင့် ဆောင်ရွက်ပေးပါသည်။",
+      "for": "Facebook တွင် ပရိသတ်များစွာရှိသော ဖန်တီးသူများ၊ မီဒီယာ Page များ၊ အနုပညာရှင်များနှင့် အမှတ်တံဆိပ်များ။",
+      "b": [
+        "Page စီမံခန့်ခွဲမှုနှင့် မူဝါဒပံ့ပိုးမှု",
+        "Rights Manager နှင့် မူပိုင်ခွင့်ကာကွယ်မှု",
+        "ဝင်ငွေရရှိရေး စီစဉ်ပေးမှု",
+        "သင်နှစ်သက်ရာနည်းလမ်းဖြင့် လစဉ်ငွေပေးချေမှု"
+      ],
+      "s": [
+        "သင့် Page လင့်ခ်နှင့် အကြောင်းအရာအမျိုးအစားကို ပို့ပေးပါ။",
+        "သင့် Page ကို စစ်ဆေးပြီး စီမံခန့်ခွဲမှုနှင့် ဝင်ငွေရရှိရေးကို စီစဉ်ပေးပါသည်။",
+        "မူဝါဒပံ့ပိုးမှုနှင့်အတူ ဝင်ငွေရရှိပြီး လစဉ် ငွေပေးချေခံရပါမည်။"
+      ],
+      "detailTitle": "ရေရှည်အတွက် အသင့်ဖြစ်သော Page တည်ဆောက်ပါ။",
+      "detailIntro": "Page စီမံခန့်ခွဲမှုတွင် နေ့စဉ်တင်ဆက်မှုအပြင် ဝင်ရောက်ခွင့်၊ မူပိုင်ခွင့်နှင့် ဝင်ငွေရရှိရေးအဆင်သင့်ဖြစ်မှုတို့ ပါဝင်ပါသည်။ EDO က Page လည်ပတ်ပုံကို စစ်ဆေးခြင်း၊ မူဝါဒပြဿနာနားလည်ခြင်းနှင့် အရည်အချင်းကိုက်ညီသော အခွင့်အလမ်းများအတွက် အဆင့်များစီစဉ်ခြင်းကို ကူညီပါသည်။",
+      "focus": [
+        "လက်ရှိအခြေအနေ စစ်ဆေးခြင်း",
+        "Page၊ တင်ဆက်သည့်အကြောင်းအရာနှင့် ကြုံတွေ့နေသောပြဿနာများကို ကြည့်ရှုပါသည်။ စီမံမှုမသဘောတူမီ ကန့်သတ်ချက်နှင့် ပိုင်ဆိုင်မှုမေးခွန်းများကို နားလည်ရန် လိုအပ်ပါသည်။",
+        "အကြောင်းအရာနှင့် မူပိုင်ခွင့်ပံ့ပိုးမှု",
+        "မူရင်းအကြောင်းအရာနှင့် ခွင့်ပြုချက်ရှင်းလင်းမှုသည် ရေရှည် Page အတွက် အခြေခံဖြစ်သည်။ သင့်တော်သည့်အခါ မူပိုင်ခွင့်စီမံမှုနှင့် ခွင့်မပြုသောအသုံးပြုမှုအထောက်အထား စုဆောင်းပုံကို ဆွေးနွေးပါသည်။",
+        "ဆက်လက်လည်ပတ်မှု",
+        "စတင်စီစဉ်ပြီးနောက်လည်း Page ကို ဂရုစိုက်ရန် လိုအပ်ပါသည်။ EDO သည် မူဝါဒမေးခွန်း၊ စီမံမှုနှင့် ရှင်းတမ်းအတွက် ဆက်သွယ်နိုင်သောအဖွဲ့အဖြစ် ပံ့ပိုးပေးပြီး တာဝန်များကို အစတွင် ရှင်းလင်းပါသည်။"
+      ],
+      "whyTitle": "EDO နှင့် Page ကို ဘာကြောင့် စီမံသင့်သလဲ။",
+      "why": "Facebook၊ YouTube နှင့် ဂီတထုတ်ဝေမှုအတွက် သီးခြားဆွေးနွေးရာတွင် လုပ်ငန်းတစ်ခုလုံး၏လိုအပ်ချက်များ လွတ်သွားနိုင်ပါသည်။ EDO တွင် သီးသန့်ပံ့ပိုးမှုနှင့် ငွေပေးချေမှုညှိနှိုင်းခြင်းကို ဆက်စပ်ဝန်ဆောင်မှုများနှင့်အတူ ရရှိနိုင်ပါသည်။ မိတ်ဖက်များကို ဝင်ရောက်ခွင့်စီမံပုံ၊ မူပိုင်ခွင့်ပံ့ပိုးမှုနှင့် ရှင်းတမ်းပွင့်လင်းမှုတို့ဖြင့်ပါ နှိုင်းယှဉ်ပါ။",
+      "prepare": [
+        "Facebook Page လင့်ခ်နှင့် တင်ဆက်သည့်အကြောင်းအရာအမျိုးအစား။",
+        "Page တွင်ပြထားသော ကန့်သတ်ချက်နှင့် ဝင်ငွေရရှိရေးအသိပေးချက်။",
+        "အကြောင်းအရာပိုင်ဆိုင်မှုနှင့် လက်ရှိစီမံမှုမိတ်ဖက်များ။",
+        "သင့်ရည်မှန်းချက်၊ ငွေထုတ်နည်းနှင့် တာဝန်ရှိဆက်သွယ်သူ။"
+      ],
+      "faq": [
+        "ဝင်ငွေရရှိရေးအတည်ပြုမှုကို အာမခံနိုင်ပါသလား။",
+        "မရပါ။ ရရှိနိုင်မှုနှင့် စစ်ဆေးအတည်ပြုမှုသည် Meta နှင့် Page အခြေအနေအပေါ် မူတည်ပါသည်။ EDO က သင့်တော်သောလမ်းကြောင်းကို ပံ့ပိုးပေးပြီး ကန့်သတ်ချက်များကို ကျော်လွှား၍ မရပါ။",
+        "ကိုယ်ပိုင်စကားဝှက် ပေးရပါမလား။",
+        "စကားဝှက်နှင့် တစ်ကြိမ်သုံးကုဒ်များ မပို့ပါနှင့်။ လိုအပ်သောဝင်ရောက်ခွင့်ကို သဘောတူပြီး ပလက်ဖောင်း၏သင့်တော်သော role ဖြင့် လုပ်ငန်းအတွက်လိုသလောက်သာ ပေးသင့်ပါသည်။",
+        "ကန့်သတ်ခံထားသော Page ကို ကူညီနိုင်ပါသလား။",
+        "အကောင့်ဝင်အချက်အလက်မပါဘဲ သက်ဆိုင်ရာအသိပေးချက်ကို မျှဝေပါ။ စစ်ဆေး၍ နောက်အဆင့်များ ဆွေးနွေးနိုင်သော်လည်း Meta က ကန့်သတ်ချက်ဖယ်ရှားမည်ဟု မအာမခံနိုင်ပါ။"
       ]
     }
   },
@@ -276,96 +366,6 @@
         "ရေးသားသူစာရင်းအပြည့်နှင့် သဘောတူထားသောဝေစုကို ပေးပါ။ မရှင်းလင်းသေးသော ပိုင်ဆိုင်မှုနှင့် ဝေစုမေးခွန်းများကို မှတ်ပုံမတင်မီ ဖြေရှင်းသင့်ပါသည်။",
         "မရရှိသေးသော royalty အားလုံးကို ပြန်ရနိုင်ပါသလား။",
         "မှတ်တမ်း၊ အကျုံးဝင်သောအခွင့်အရေးနှင့် ကောက်ခံမှုလုပ်ငန်းစဉ်ပေါ် မူတည်ပါသည်။ စစ်ဆေးနိုင်သော်လည်း အသုံးပြုမှုတိုင်းနှင့် ငွေပမာဏတိုင်း ပြန်ရမည်ဟု မအာမခံနိုင်ပါ။"
-      ]
-    }
-  },
-  {
-    "id": "facebook",
-    "extra": "payout",
-    "en": {
-      "t": "Facebook Page Management",
-      "tag": "Monetize and protect your Facebook Page.",
-      "p": "Grow and monetize your Facebook Page with EDO. We manage your Page operations, policy compliance and monetization setup through our partner network.",
-      "for": "Creators, media pages, artists and brands with a large Facebook audience.",
-      "b": [
-        "Page operations and policy support",
-        "Rights Manager and copyright protection",
-        "Monetization setup",
-        "Monthly payouts by your preferred method"
-      ],
-      "s": [
-        "Share your Page link and content type.",
-        "We review your Page and set up management and monetization.",
-        "You earn and get paid monthly, with policy support along the way."
-      ],
-      "detailTitle": "Build a Page that is ready for the long term.",
-      "detailIntro": "Page management connects everyday publishing with the less visible work of permissions, rights and monetization readiness. EDO helps creators and media teams review how a Page is operated, understand policy issues and organize the next steps for eligible monetization opportunities.",
-      "focus": [
-        "A review of your starting point",
-        "We look at the Page, the type of content you publish and the issues you are facing. Existing restrictions and ownership questions should be understood before a management or monetization plan is agreed.",
-        "Content and rights support",
-        "Original content and clear permissions are central to a sustainable Page. Where appropriate, we discuss rights management and how to document unauthorized uses for review.",
-        "Operational continuity",
-        "A Page needs ongoing attention after setup. EDO provides a point of contact for policy questions, management coordination and reporting discussions, with the agreed responsibilities made clear at the start."
-      ],
-      "whyTitle": "Why manage your Page with EDO?",
-      "why": "For a creator working across Facebook, YouTube and music releases, separate support conversations can miss the bigger picture. EDO brings these services together with dedicated support and payment coordination. Compare partners on access practices, rights support and reporting clarity, as well as the commercial terms they offer.",
-      "prepare": [
-        "Your Facebook Page link and the type of content you publish.",
-        "A summary of restrictions or monetization messages shown on your Page.",
-        "Information about content ownership and existing management partners.",
-        "Your goals, preferred payment method and authorized business contact."
-      ],
-      "faq": [
-        "Can you guarantee monetization approval?",
-        "No. Availability, eligibility and review depend on Meta and the Page’s circumstances. We assess your setup and support eligible routes; management cannot bypass platform restrictions.",
-        "Do I need to share my personal password?",
-        "Do not send passwords or one-time codes. Any required access should be agreed and provided through appropriate platform roles, with permissions limited to the work involved.",
-        "Can you help with a restricted Page?",
-        "Share the relevant notice and context without sensitive login details. We can review the issue and discuss next steps, but cannot guarantee that Meta will remove a restriction."
-      ]
-    },
-    "my": {
-      "t": "Facebook Page စီမံခန့်ခွဲမှု",
-      "tag": "သင့် Facebook Page မှ ဝင်ငွေရယူပြီး ကာကွယ်ပါ။",
-      "p": "EDO နှင့်အတူ သင့် Facebook Page ကို တိုးတက်စေပြီး ဝင်ငွေရအောင် လုပ်ဆောင်ပါ။ ကျွန်ုပ်တို့က သင့် Page စီမံခန့်ခွဲမှု၊ မူဝါဒလိုက်နာမှုနှင့် ဝင်ငွေရရှိရေး စီစဉ်မှုတို့ကို ကျွန်ုပ်တို့၏ မိတ်ဖက်ကွန်ရက်မှတစ်ဆင့် ဆောင်ရွက်ပေးပါသည်။",
-      "for": "Facebook တွင် ပရိသတ်များစွာရှိသော ဖန်တီးသူများ၊ မီဒီယာ Page များ၊ အနုပညာရှင်များနှင့် အမှတ်တံဆိပ်များ။",
-      "b": [
-        "Page စီမံခန့်ခွဲမှုနှင့် မူဝါဒပံ့ပိုးမှု",
-        "Rights Manager နှင့် မူပိုင်ခွင့်ကာကွယ်မှု",
-        "ဝင်ငွေရရှိရေး စီစဉ်ပေးမှု",
-        "သင်နှစ်သက်ရာနည်းလမ်းဖြင့် လစဉ်ငွေပေးချေမှု"
-      ],
-      "s": [
-        "သင့် Page လင့်ခ်နှင့် အကြောင်းအရာအမျိုးအစားကို ပို့ပေးပါ။",
-        "သင့် Page ကို စစ်ဆေးပြီး စီမံခန့်ခွဲမှုနှင့် ဝင်ငွေရရှိရေးကို စီစဉ်ပေးပါသည်။",
-        "မူဝါဒပံ့ပိုးမှုနှင့်အတူ ဝင်ငွေရရှိပြီး လစဉ် ငွေပေးချေခံရပါမည်။"
-      ],
-      "detailTitle": "ရေရှည်အတွက် အသင့်ဖြစ်သော Page တည်ဆောက်ပါ။",
-      "detailIntro": "Page စီမံခန့်ခွဲမှုတွင် နေ့စဉ်တင်ဆက်မှုအပြင် ဝင်ရောက်ခွင့်၊ မူပိုင်ခွင့်နှင့် ဝင်ငွေရရှိရေးအဆင်သင့်ဖြစ်မှုတို့ ပါဝင်ပါသည်။ EDO က Page လည်ပတ်ပုံကို စစ်ဆေးခြင်း၊ မူဝါဒပြဿနာနားလည်ခြင်းနှင့် အရည်အချင်းကိုက်ညီသော အခွင့်အလမ်းများအတွက် အဆင့်များစီစဉ်ခြင်းကို ကူညီပါသည်။",
-      "focus": [
-        "လက်ရှိအခြေအနေ စစ်ဆေးခြင်း",
-        "Page၊ တင်ဆက်သည့်အကြောင်းအရာနှင့် ကြုံတွေ့နေသောပြဿနာများကို ကြည့်ရှုပါသည်။ စီမံမှုမသဘောတူမီ ကန့်သတ်ချက်နှင့် ပိုင်ဆိုင်မှုမေးခွန်းများကို နားလည်ရန် လိုအပ်ပါသည်။",
-        "အကြောင်းအရာနှင့် မူပိုင်ခွင့်ပံ့ပိုးမှု",
-        "မူရင်းအကြောင်းအရာနှင့် ခွင့်ပြုချက်ရှင်းလင်းမှုသည် ရေရှည် Page အတွက် အခြေခံဖြစ်သည်။ သင့်တော်သည့်အခါ မူပိုင်ခွင့်စီမံမှုနှင့် ခွင့်မပြုသောအသုံးပြုမှုအထောက်အထား စုဆောင်းပုံကို ဆွေးနွေးပါသည်။",
-        "ဆက်လက်လည်ပတ်မှု",
-        "စတင်စီစဉ်ပြီးနောက်လည်း Page ကို ဂရုစိုက်ရန် လိုအပ်ပါသည်။ EDO သည် မူဝါဒမေးခွန်း၊ စီမံမှုနှင့် ရှင်းတမ်းအတွက် ဆက်သွယ်နိုင်သောအဖွဲ့အဖြစ် ပံ့ပိုးပေးပြီး တာဝန်များကို အစတွင် ရှင်းလင်းပါသည်။"
-      ],
-      "whyTitle": "EDO နှင့် Page ကို ဘာကြောင့် စီမံသင့်သလဲ။",
-      "why": "Facebook၊ YouTube နှင့် ဂီတထုတ်ဝေမှုအတွက် သီးခြားဆွေးနွေးရာတွင် လုပ်ငန်းတစ်ခုလုံး၏လိုအပ်ချက်များ လွတ်သွားနိုင်ပါသည်။ EDO တွင် သီးသန့်ပံ့ပိုးမှုနှင့် ငွေပေးချေမှုညှိနှိုင်းခြင်းကို ဆက်စပ်ဝန်ဆောင်မှုများနှင့်အတူ ရရှိနိုင်ပါသည်။ မိတ်ဖက်များကို ဝင်ရောက်ခွင့်စီမံပုံ၊ မူပိုင်ခွင့်ပံ့ပိုးမှုနှင့် ရှင်းတမ်းပွင့်လင်းမှုတို့ဖြင့်ပါ နှိုင်းယှဉ်ပါ။",
-      "prepare": [
-        "Facebook Page လင့်ခ်နှင့် တင်ဆက်သည့်အကြောင်းအရာအမျိုးအစား။",
-        "Page တွင်ပြထားသော ကန့်သတ်ချက်နှင့် ဝင်ငွေရရှိရေးအသိပေးချက်။",
-        "အကြောင်းအရာပိုင်ဆိုင်မှုနှင့် လက်ရှိစီမံမှုမိတ်ဖက်များ။",
-        "သင့်ရည်မှန်းချက်၊ ငွေထုတ်နည်းနှင့် တာဝန်ရှိဆက်သွယ်သူ။"
-      ],
-      "faq": [
-        "ဝင်ငွေရရှိရေးအတည်ပြုမှုကို အာမခံနိုင်ပါသလား။",
-        "မရပါ။ ရရှိနိုင်မှုနှင့် စစ်ဆေးအတည်ပြုမှုသည် Meta နှင့် Page အခြေအနေအပေါ် မူတည်ပါသည်။ EDO က သင့်တော်သောလမ်းကြောင်းကို ပံ့ပိုးပေးပြီး ကန့်သတ်ချက်များကို ကျော်လွှား၍ မရပါ။",
-        "ကိုယ်ပိုင်စကားဝှက် ပေးရပါမလား။",
-        "စကားဝှက်နှင့် တစ်ကြိမ်သုံးကုဒ်များ မပို့ပါနှင့်။ လိုအပ်သောဝင်ရောက်ခွင့်ကို သဘောတူပြီး ပလက်ဖောင်း၏သင့်တော်သော role ဖြင့် လုပ်ငန်းအတွက်လိုသလောက်သာ ပေးသင့်ပါသည်။",
-        "ကန့်သတ်ခံထားသော Page ကို ကူညီနိုင်ပါသလား။",
-        "အကောင့်ဝင်အချက်အလက်မပါဘဲ သက်ဆိုင်ရာအသိပေးချက်ကို မျှဝေပါ။ စစ်ဆေး၍ နောက်အဆင့်များ ဆွေးနွေးနိုင်သော်လည်း Meta က ကန့်သတ်ချက်ဖယ်ရှားမည်ဟု မအာမခံနိုင်ပါ။"
       ]
     }
   },
@@ -554,6 +554,186 @@
     }
   },
   {
+    "id": "video-production",
+    "extra": "",
+    "en": {
+      "t": "Music Video Production",
+      "tag": "From first idea to final cut.",
+      "p": "Our team plans, shoots and edits music videos that look great and are ready for YouTube and social platforms.",
+      "for": "Artists and labels who want polished music videos.",
+      "b": [
+        "Concept, storyboard and planning",
+        "Filming and direction",
+        "Editing, color and sound finishing",
+        "Delivery in the right format for each platform"
+      ],
+      "s": [
+        "Share your song, ideas and budget.",
+        "We plan the concept, then shoot and edit.",
+        "You approve the final cut and we deliver it for every platform."
+      ],
+      "detailTitle": "Turn the feeling of your song into a visual story.",
+      "detailIntro": "Music video production brings creative direction and practical planning together. The strongest starting point is a shared understanding of the song, audience and budget. EDO works with artists and labels to shape a brief, plan the production and carry the idea through to an agreed final edit.",
+      "focus": [
+        "Creative direction",
+        "Start with the mood, message and references behind the track. A focused concept gives the production a purpose and helps the team make consistent choices about performance, locations and visual style.",
+        "A practical production plan",
+        "Scope, schedule and responsibilities need to be agreed before filming. Discuss locations, performers, required permissions and deliverables so the creative idea fits the available resources.",
+        "Editing for the release",
+        "The edit brings performance, pacing and sound together. Agree the review stages, revision allowance and final formats in advance, including any additional versions needed for your release campaign."
+      ],
+      "whyTitle": "Why create your video with EDO?",
+      "why": "EDO connects the creative conversation with the way the video will be released. Distribution and rights requirements can be discussed while the project is being planned, helping the final materials serve the release. When comparing production partners, consider the concept, deliverables, revision process and communication as carefully as the quoted price.",
+      "prepare": [
+        "Your track, lyrics and the story or mood you want to express.",
+        "Visual references, audience and preferred release timing.",
+        "Budget range, location ideas and available performers.",
+        "Required video formats, versions and distribution plans."
+      ],
+      "faq": [
+        "Can you work with an idea that is still rough?",
+        "Yes. Share the track, references and what you want the audience to feel. The first discussion helps turn that starting point into a defined brief and scope.",
+        "Are filming and revisions unlimited?",
+        "No. Shooting requirements, edit stages, revisions and deliverables should be agreed in the project scope. Changes outside that scope need a separate discussion.",
+        "Is distribution included in production?",
+        "Production and distribution are separate services unless your proposal includes both. Tell us where you want to release the video so we can discuss the complete plan."
+      ]
+    },
+    "my": {
+      "t": "ဂီတဗီဒီယို ထုတ်လုပ်ရေး",
+      "tag": "စိတ်ကူးစတင်ချိန်မှ နောက်ဆုံးဗီဒီယိုအထိ။",
+      "p": "ကျွန်ုပ်တို့အဖွဲ့သည် YouTube နှင့် လူမှုကွန်ရက်ပလက်ဖောင်းများအတွက် အသင့်ဖြစ်သော ဂီတဗီဒီယိုများကို စီစဉ်၊ ရိုက်ကူး၊ တည်းဖြတ်ပေးပါသည်။",
+      "for": "ပြည့်စုံလှပသော ဂီတဗီဒီယိုများ လိုချင်သည့် အနုပညာရှင်များနှင့် Label များ။",
+      "b": [
+        "စိတ်ကူးဖော်ထုတ်ခြင်း၊ Storyboard နှင့် ကြိုတင်စီစဉ်ခြင်း",
+        "ရိုက်ကူးခြင်းနှင့် ဒါရိုက်တာလုပ်ငန်း",
+        "တည်းဖြတ်ခြင်း၊ အရောင်နှင့် အသံ ပြီးစီးအောင်ပြင်ဆင်ခြင်း",
+        "ပလက်ဖောင်းတစ်ခုချင်းစီအတွက် သင့်တော်သော ဖော်မတ်ဖြင့် ပို့ဆောင်ခြင်း"
+      ],
+      "s": [
+        "သင့်သီချင်း၊ စိတ်ကူးများနှင့် ဘတ်ဂျက်ကို မျှဝေပါ။",
+        "စိတ်ကူးကို စီစဉ်ပြီး ရိုက်ကူးတည်းဖြတ်ပါသည်။",
+        "နောက်ဆုံးဗီဒီယိုကို သင်အတည်ပြုပြီးနောက် ပလက်ဖောင်းတိုင်းအတွက် ပို့ဆောင်ပေးပါသည်။"
+      ],
+      "detailTitle": "သီချင်း၏ခံစားချက်ကို ရုပ်ပုံဇာတ်လမ်းအဖြစ် ဖန်တီးပါ။",
+      "detailIntro": "ဂီတဗီဒီယိုထုတ်လုပ်မှုသည် ဖန်တီးမှုလမ်းညွှန်ချက်နှင့် လက်တွေ့အစီအစဉ်ကို ပေါင်းစပ်ပါသည်။ သီချင်း၊ ပရိသတ်နှင့် ဘတ်ဂျက်ကို အတူနားလည်ခြင်းက ကောင်းမွန်သောအစဖြစ်သည်။ EDO က အနုပညာရှင်နှင့် Label များနှင့်အတူ လိုအပ်ချက်သတ်မှတ်ခြင်း၊ ထုတ်လုပ်မှုစီစဉ်ခြင်းနှင့် သဘောတူထားသောနောက်ဆုံးတည်းဖြတ်မှုအထိ ဆောင်ရွက်ပါသည်။",
+      "focus": [
+        "ဖန်တီးမှု ဦးတည်ချက်",
+        "သီချင်း၏ခံစားချက်၊ သတင်းစကားနှင့် နမူနာစိတ်ကူးများမှ စတင်ပါ။ အယူအဆတိကျမှုက သရုပ်ဆောင်မှု၊ နေရာနှင့် ရုပ်ပုံပုံစံတို့ကို တစ်သမတ်တည်းရွေးချယ်ရန် ကူညီပါသည်။",
+        "လက်တွေ့ကျသော ထုတ်လုပ်မှုအစီအစဉ်",
+        "မရိုက်ကူးမီ အတိုင်းအတာ၊ အချိန်ဇယားနှင့် တာဝန်များကို သဘောတူပါ။ နေရာ၊ ပါဝင်သူ၊ ခွင့်ပြုချက်နှင့် ပေးအပ်မည့်ဖိုင်များကို ရရှိနိုင်သောအရင်းအမြစ်နှင့် ကိုက်ညီအောင် ဆွေးနွေးပါ။",
+        "ထုတ်ဝေမှုအတွက် တည်းဖြတ်ခြင်း",
+        "တည်းဖြတ်မှုသည် သရုပ်ဆောင်ချက်၊ အရှိန်အဟုန်နှင့် အသံကို ပေါင်းစပ်ပါသည်။ စစ်ဆေးသည့်အဆင့်၊ ပြင်ဆင်ခွင့်အကြိမ်နှင့် နောက်ဆုံးဖိုင်ပုံစံအပြင် အခြား version လိုအပ်ချက်ကိုပါ ကြိုတင်သဘောတူပါ။"
+      ],
+      "whyTitle": "EDO နှင့် ဗီဒီယိုကို ဘာကြောင့် ဖန်တီးသင့်သလဲ။",
+      "why": "EDO က ဖန်တီးမှုဆွေးနွေးချက်ကို ဗီဒီယိုထုတ်ဝေမည့်ပုံစံနှင့် ချိတ်ဆက်ပေးပါသည်။ စီမံကိန်းရေးဆွဲချိန်ကတည်းက ဖြန့်ချိရေးနှင့် မူပိုင်ခွင့်လိုအပ်ချက်များကို ဆွေးနွေးနိုင်သဖြင့် နောက်ဆုံးဖိုင်များက ထုတ်ဝေမှုအတွက် အသုံးဝင်စေပါသည်။ ထုတ်လုပ်ရေးမိတ်ဖက်ရွေးချယ်ရာတွင် စျေးနှုန်းအပြင် အယူအဆ၊ ပေးအပ်မည့်အရာ၊ ပြင်ဆင်ပုံနှင့် ဆက်သွယ်မှုကိုပါ စဉ်းစားပါ။",
+      "prepare": [
+        "သင့်သီချင်း၊ စာသားနှင့် ဖော်ပြလိုသောဇာတ်လမ်း သို့မဟုတ် ခံစားချက်။",
+        "ရုပ်ပုံနမူနာ၊ ပရိသတ်နှင့် ထုတ်ဝေလိုသောအချိန်။",
+        "ဘတ်ဂျက်အကွာအဝေး၊ နေရာစိတ်ကူးနှင့် ပါဝင်နိုင်သူများ။",
+        "လိုအပ်သောဗီဒီယိုဖိုင်ပုံစံ၊ version နှင့် ဖြန့်ချိရေးအစီအစဉ်။"
+      ],
+      "faq": [
+        "မပြည့်စုံသေးသောစိတ်ကူးဖြင့် စနိုင်ပါသလား။",
+        "စနိုင်ပါသည်။ သီချင်း၊ နမူနာနှင့် ပရိသတ်ကို ခံစားစေလိုသည့်အရာကို မျှဝေပါ။ ပထမဆွေးနွေးမှုက လိုအပ်ချက်နှင့် အတိုင်းအတာကို သတ်မှတ်ရန် ကူညီပါသည်။",
+        "ရိုက်ကူးမှုနှင့် ပြင်ဆင်မှု အကန့်အသတ်မရှိပါသလား။",
+        "မဟုတ်ပါ။ ရိုက်ကူးမှု၊ တည်းဖြတ်အဆင့်၊ ပြင်ဆင်ခွင့်နှင့် ပေးအပ်မည့်အရာကို စီမံကိန်းအတိုင်းအတာတွင် သဘောတူရပါမည်။ အပြင်ဘက်ပြောင်းလဲမှုများကို သီးခြားဆွေးနွေးရပါမည်။",
+        "ထုတ်လုပ်မှုတွင် ဖြန့်ချိမှု ပါဝင်ပါသလား။",
+        "အဆိုပြုချက်တွင် နှစ်မျိုးလုံးမပါပါက သီးခြားဝန်ဆောင်မှုများဖြစ်သည်။ ထုတ်ဝေလိုသောနေရာကို ပြောပြ၍ အစီအစဉ်တစ်ခုလုံးကို ဆွေးနွေးနိုင်ပါသည်။"
+      ]
+    }
+  },
+  {
+    "id": "funding",
+    "extra": "",
+    "en": {
+      "t": "Funding",
+      "tag": "Funding support for creators, artists, labels and channels.",
+      "p": "Growing a channel, catalog or label takes money before it earns. EDO discusses funding support with the creators, artists, labels and channels we work with. Terms are agreed case by case after we review your catalog or channel, and funding is subject to approval.",
+      "for": "Creators, artists, labels and channels with an audience or catalog who want to invest in their growth.",
+      "b": [
+        "Funding options discussed case by case",
+        "Review of your catalog or channel performance",
+        "Clear written terms before you agree",
+        "Ongoing support from your EDO team"
+      ],
+      "s": [
+        "Tell us about your channel, catalog or project and what you want to fund.",
+        "We review your performance, rights and history.",
+        "If we can offer funding, we send clear terms for you to review."
+      ],
+      "detailTitle": "Fund your next step, with clear terms.",
+      "detailIntro": "Funding support works best when both sides understand the numbers. EDO reviews what you already have, discusses what you want to build, and explains the terms in writing so you can decide with full information.",
+      "focus": [
+        "Understand your catalog or channel",
+        "We look at your audience, catalog, rights and earning history to understand what funding could realistically support.",
+        "Discuss what you want to fund",
+        "A release, a production, a channel's growth or a new project: share the plan and the budget so we can talk through the options.",
+        "Agree clear terms",
+        "If we can offer funding, the terms are explained in writing before you commit. Funding is subject to review and approval."
+      ],
+      "whyTitle": "Why talk to EDO about funding?",
+      "why": "EDO already works with creators on distribution, channel management and rights, so we can see the full picture of your work. That context helps us discuss funding that fits your situation. Be wary of any offer that promises approval or specific amounts before reviewing your work.",
+      "prepare": [
+        "Links to your channel, catalog or releases.",
+        "Recent earnings or statements, if you have them.",
+        "A short description of what you want to fund.",
+        "Ownership records and any existing agreements."
+      ],
+      "faq": [
+        "Is funding guaranteed?",
+        "No. Funding depends on our review of your catalog or channel and on approval. We never promise approval or specific amounts in advance.",
+        "What can funding be used for?",
+        "Share your plan with us. We discuss what is appropriate case by case, depending on your project and the agreed terms.",
+        "Will I see the terms before I agree?",
+        "Yes. If we can offer funding, we explain the terms in writing before you commit."
+      ]
+    },
+    "my": {
+      "t": "ရန်ပုံငွေ ပံ့ပိုးမှု",
+      "tag": "ဖန်တီးသူများ၊ အနုပညာရှင်များ၊ Label များနှင့် ချန်နယ်များအတွက် ရန်ပုံငွေ ပံ့ပိုးမှု။",
+      "p": "ချန်နယ်၊ ကတ်တလောက် သို့မဟုတ် Label တစ်ခု ကြီးထွားလာရန် ဝင်ငွေမရမီ ရန်ပုံငွေ လိုအပ်တတ်ပါသည်။ ကျွန်ုပ်တို့နှင့် လုပ်ကိုင်သော ဖန်တီးသူများ၊ အနုပညာရှင်များ၊ Label များနှင့် ချန်နယ်များအတွက် ရန်ပုံငွေ ပံ့ပိုးမှုကို ဆွေးနွေးပေးပါသည်။ သင့်ကတ်တလောက် သို့မဟုတ် ချန်နယ်ကို စစ်ဆေးပြီးနောက် အခြေအနေအလိုက် စည်းကမ်းချက်များကို သဘောတူပြီး ရန်ပုံငွေသည် အတည်ပြုချက်အပေါ် မူတည်ပါသည်။",
+      "for": "ပရိသတ် သို့မဟုတ် ကတ်တလောက်ရှိပြီး ကြီးထွားမှုအတွက် ရင်းနှီးမြှုပ်နှံလိုသော ဖန်တီးသူများ၊ အနုပညာရှင်များ၊ Label များနှင့် ချန်နယ်များ။",
+      "b": [
+        "အခြေအနေအလိုက် ရန်ပုံငွေ ရွေးချယ်စရာများ ဆွေးနွေးခြင်း",
+        "သင့်ကတ်တလောက် သို့မဟုတ် ချန်နယ်စွမ်းဆောင်ရည်ကို စစ်ဆေးခြင်း",
+        "သဘောတူမီ ရှင်းလင်းသော စာဖြင့်ရေးထားသည့် စည်းကမ်းချက်များ",
+        "သင့် EDO အဖွဲ့၏ ဆက်လက်ပံ့ပိုးမှု"
+      ],
+      "s": [
+        "သင့်ချန်နယ်၊ ကတ်တလောက် သို့မဟုတ် စီမံကိန်းနှင့် ရန်ပုံငွေ လိုအပ်သည့်အရာကို ကျွန်ုပ်တို့ထံ ပြောပြပါ။",
+        "သင့်စွမ်းဆောင်ရည်၊ အခွင့်အရေးနှင့် မှတ်တမ်းကို ကျွန်ုပ်တို့ စစ်ဆေးပါမည်။",
+        "ရန်ပုံငွေ ပံ့ပိုးနိုင်ပါက သင်ဖတ်ရှုရန် ရှင်းလင်းသော စည်းကမ်းချက်များ ပို့ပေးပါမည်။"
+      ],
+      "detailTitle": "သင့်နောက်တစ်ဆင့်ကို ရှင်းလင်းသော စည်းကမ်းချက်များဖြင့် ရန်ပုံငွေပံ့ပိုးပါ။",
+      "detailIntro": "နှစ်ဖက်စလုံး ကိန်းဂဏန်းများကို နားလည်သောအခါ ရန်ပုံငွေပံ့ပိုးမှု အကောင်းဆုံးဖြစ်ပါသည်။ EDO သည် သင့်တွင်ရှိပြီးသားကို စစ်ဆေးပြီး သင်တည်ဆောက်လိုသည့်အရာကို ဆွေးနွေးကာ အချက်အလက်အပြည့်အစုံဖြင့် ဆုံးဖြတ်နိုင်ရန် စည်းကမ်းချက်များကို စာဖြင့် ရှင်းပြပါသည်။",
+      "focus": [
+        "သင့်ကတ်တလောက် သို့မဟုတ် ချန်နယ်ကို နားလည်ခြင်း",
+        "ရန်ပုံငွေက လက်တွေ့ဘာကို ပံ့ပိုးနိုင်မလဲ ဆိုတာ နားလည်ရန် သင့်ပရိသတ်၊ ကတ်တလောက်၊ အခွင့်အရေးနှင့် ဝင်ငွေမှတ်တမ်းကို ကြည့်ရှုပါသည်။",
+        "ရန်ပုံငွေလိုသည့်အရာကို ဆွေးနွေးခြင်း",
+        "ထုတ်ဝေမှု၊ ထုတ်လုပ်မှု၊ ချန်နယ်ကြီးထွားမှု သို့မဟုတ် စီမံကိန်းသစ် - ရွေးချယ်စရာများကို ဆွေးနွေးနိုင်ရန် အစီအစဉ်နှင့် ဘတ်ဂျက်ကို မျှဝေပါ။",
+        "ရှင်းလင်းသော စည်းကမ်းချက်များ သဘောတူခြင်း",
+        "ရန်ပုံငွေ ပံ့ပိုးနိုင်ပါက သင်မကတိပြုမီ စည်းကမ်းချက်များကို စာဖြင့် ရှင်းပြပါမည်။ ရန်ပုံငွေသည် စစ်ဆေးမှုနှင့် အတည်ပြုချက်အပေါ် မူတည်ပါသည်။"
+      ],
+      "whyTitle": "ရန်ပုံငွေအတွက် EDO နှင့် ဘာကြောင့် ဆွေးနွေးသင့်သလဲ။",
+      "why": "EDO သည် ဖန်တီးသူများနှင့် ဖြန့်ချိရေး၊ ချန်နယ်စီမံခန့်ခွဲမှုနှင့် အခွင့်အရေးများတွင် လုပ်ကိုင်ပြီးဖြစ်သောကြောင့် သင့်လုပ်ငန်း၏ ပုံရိပ်အပြည့်အစုံကို မြင်နိုင်ပါသည်။ ထိုအချက်က သင့်အခြေအနေနှင့် ကိုက်ညီသော ရန်ပုံငွေကို ဆွေးနွေးရာတွင် အထောက်အကူဖြစ်ပါသည်။ သင့်လုပ်ငန်းကို မစစ်ဆေးမီ အတည်ပြုချက် သို့မဟုတ် သတ်မှတ်ထားသော ပမာဏကို ကတိပြုသည့် ကမ်းလှမ်းချက်ကို သတိထားပါ။",
+      "prepare": [
+        "သင့်ချန်နယ်၊ ကတ်တလောက် သို့မဟုတ် ထုတ်ဝေမှုများ၏ လင့်ခ်များ။",
+        "လတ်တလော ဝင်ငွေ သို့မဟုတ် ရှင်းတမ်းများ (ရှိပါက)။",
+        "ရန်ပုံငွေလိုသည့်အရာကို အတိုချုပ် ဖော်ပြချက်။",
+        "ပိုင်ဆိုင်မှုမှတ်တမ်းများနှင့် ရှိပြီးသား သဘောတူစာချုပ်များ။"
+      ],
+      "faq": [
+        "ရန်ပုံငွေကို အာမခံထားပါသလား။",
+        "မဟုတ်ပါ။ ရန်ပုံငွေသည် သင့်ကတ်တလောက် သို့မဟုတ် ချန်နယ်ကို ကျွန်ုပ်တို့စစ်ဆေးမှုနှင့် အတည်ပြုချက်အပေါ် မူတည်ပါသည်။ အတည်ပြုချက် သို့မဟုတ် သတ်မှတ်ပမာဏကို ကြိုတင်ကတိမပြုပါ။",
+        "ရန်ပုံငွေကို ဘာအတွက် သုံးနိုင်သလဲ။",
+        "သင့်အစီအစဉ်ကို ကျွန်ုပ်တို့ထံ မျှဝေပါ။ သင့်စီမံကိန်းနှင့် သဘောတူစည်းကမ်းချက်များအလိုက် သင့်လျော်သည့်အရာကို အခြေအနေအလိုက် ဆွေးနွေးပါသည်။",
+        "သဘောမတူမီ စည်းကမ်းချက်များကို မြင်ရပါမလား။",
+        "မြင်ရပါမည်။ ရန်ပုံငွေ ပံ့ပိုးနိုင်ပါက သင်မကတိပြုမီ စည်းကမ်းချက်များကို စာဖြင့် ရှင်းပြပါမည်။"
+      ]
+    }
+  },
+  {
     "id": "copyright",
     "extra": "",
     "en": {
@@ -644,92 +824,92 @@
     }
   },
   {
-    "id": "video-production",
+    "id": "film-protection",
     "extra": "",
     "en": {
-      "t": "Music Video Production",
-      "tag": "From first idea to final cut.",
-      "p": "Our team plans, shoots and edits music videos that look great and are ready for YouTube and social platforms.",
-      "for": "Artists and labels who want polished music videos.",
+      "t": "Movie & Film Protection",
+      "tag": "Protect your films and collect revenue from unauthorized uploads with Content ID claims.",
+      "p": "Movies and films are often uploaded without permission. EDO helps film owners protect their work: when others upload your content, Content ID claims let you collect the revenue from those uploads and, where the platform's rules allow, have the unauthorized use stopped. Results depend on the rights you hold and platform review.",
+      "for": "Film producers, studios, distributors and rights holders whose movies are being reused or re-uploaded without permission.",
       "b": [
-        "Concept, storyboard and planning",
-        "Filming and direction",
-        "Editing, color and sound finishing",
-        "Delivery in the right format for each platform"
+        "Content ID claiming for movies and films",
+        "Revenue from claimed unauthorized uploads",
+        "Stopping unauthorized use where platform rules allow",
+        "Claim and revenue reporting"
       ],
       "s": [
-        "Share your song, ideas and budget.",
-        "We plan the concept, then shoot and edit.",
-        "You approve the final cut and we deliver it for every platform."
+        "Send us your film, proof of ownership and the territories you hold rights for.",
+        "We add it to our Content ID tools and watch for matching uploads.",
+        "We claim matches to collect revenue or have the use stopped, then report back."
       ],
-      "detailTitle": "Turn the feeling of your song into a visual story.",
-      "detailIntro": "Music video production brings creative direction and practical planning together. The strongest starting point is a shared understanding of the song, audience and budget. EDO works with artists and labels to shape a brief, plan the production and carry the idea through to an agreed final edit.",
+      "detailTitle": "Turn unauthorized uploads into revenue, or stop them.",
+      "detailIntro": "When people upload your movies without permission, you have two good options: collect the revenue those uploads generate, or have the unauthorized use stopped. Content ID claiming makes both possible at scale, and EDO manages it for you.",
       "focus": [
-        "Creative direction",
-        "Start with the mood, message and references behind the track. A focused concept gives the production a purpose and helps the team make consistent choices about performance, locations and visual style.",
-        "A practical production plan",
-        "Scope, schedule and responsibilities need to be agreed before filming. Discuss locations, performers, required permissions and deliverables so the creative idea fits the available resources.",
-        "Editing for the release",
-        "The edit brings performance, pacing and sound together. Agree the review stages, revision allowance and final formats in advance, including any additional versions needed for your release campaign."
+        "Claim and collect revenue",
+        "When someone uploads your film or clips of it, a Content ID claim lets the revenue from that video go to you, as far as platform rules and your rights allow.",
+        "Stop unauthorized use",
+        "If you prefer, a claim can block or remove the unauthorized video, where the platform's rules allow it.",
+        "Watch videos people upload",
+        "Uploaders reuse movies in many forms. We monitor for matches and review them so a claim fits the situation and your rights."
       ],
-      "whyTitle": "Why create your video with EDO?",
-      "why": "EDO connects the creative conversation with the way the video will be released. Distribution and rights requirements can be discussed while the project is being planned, helping the final materials serve the release. When comparing production partners, consider the concept, deliverables, revision process and communication as carefully as the quoted price.",
+      "whyTitle": "Why work with EDO on film protection?",
+      "why": "EDO runs Content ID claiming alongside YouTube channel management and copyright protection, so film owners get one team handling claims, revenue and reporting. Choose a partner that reviews matches carefully and reports clearly, not one that promises to remove everything.",
       "prepare": [
-        "Your track, lyrics and the story or mood you want to express.",
-        "Visual references, audience and preferred release timing.",
-        "Budget range, location ideas and available performers.",
-        "Required video formats, versions and distribution plans."
+        "Your film or trailers and the titles to protect.",
+        "Proof of ownership and the territories you hold rights for.",
+        "Existing distribution or licensing agreements.",
+        "Any platform notices or earlier claims."
       ],
       "faq": [
-        "Can you work with an idea that is still rough?",
-        "Yes. Share the track, references and what you want the audience to feel. The first discussion helps turn that starting point into a defined brief and scope.",
-        "Are filming and revisions unlimited?",
-        "No. Shooting requirements, edit stages, revisions and deliverables should be agreed in the project scope. Changes outside that scope need a separate discussion.",
-        "Is distribution included in production?",
-        "Production and distribution are separate services unless your proposal includes both. Tell us where you want to release the video so we can discuss the complete plan."
+        "Can every unauthorized upload be claimed?",
+        "No. Claims depend on your rights, the matching content and platform review. No service can guarantee every upload will be claimed or removed.",
+        "Can I collect revenue instead of removing videos?",
+        "Often yes. A Content ID claim can monetize a matching video for you, where the platform's rules allow it, or block it if you prefer.",
+        "What if someone's use is authorized?",
+        "We review matches before pursuing them. Licenses, fair-use questions and previous agreements are considered so claims are not made carelessly."
       ]
     },
     "my": {
-      "t": "ဂီတဗီဒီယို ထုတ်လုပ်ရေး",
-      "tag": "စိတ်ကူးစတင်ချိန်မှ နောက်ဆုံးဗီဒီယိုအထိ။",
-      "p": "ကျွန်ုပ်တို့အဖွဲ့သည် YouTube နှင့် လူမှုကွန်ရက်ပလက်ဖောင်းများအတွက် အသင့်ဖြစ်သော ဂီတဗီဒီယိုများကို စီစဉ်၊ ရိုက်ကူး၊ တည်းဖြတ်ပေးပါသည်။",
-      "for": "ပြည့်စုံလှပသော ဂီတဗီဒီယိုများ လိုချင်သည့် အနုပညာရှင်များနှင့် Label များ။",
+      "t": "ရုပ်ရှင်နှင့် ဖလင် ကာကွယ်ရေး",
+      "tag": "သင့်ရုပ်ရှင်များကို ကာကွယ်ပြီး ခွင့်ပြုချက်မရှိ တင်ထားသော ဗီဒီယိုများမှ Content ID claim ဖြင့် ဝင်ငွေရယူပါ။",
+      "p": "ရုပ်ရှင်နှင့် ဖလင်များကို ခွင့်ပြုချက်မရှိဘဲ တင်ကြတတ်ပါသည်။ EDO သည် ရုပ်ရှင်ပိုင်ရှင်များ၏ လက်ရာကို ကာကွယ်ရာတွင် ကူညီပါသည်။ သူတစ်ပါးက သင့်အကြောင်းအရာကို တင်ထားသောအခါ Content ID claim ဖြင့် ထိုဗီဒီယိုများမှ ဝင်ငွေကို သင်ရယူနိုင်ပြီး ပလက်ဖောင်းစည်းမျဉ်းက ခွင့်ပြုပါက ခွင့်ပြုချက်မရှိသော အသုံးပြုမှုကို ရပ်တန့်နိုင်ပါသည်။ ရလဒ်သည် သင်ကိုင်ဆောင်သော အခွင့်အရေးနှင့် ပလက်ဖောင်းစစ်ဆေးမှုအပေါ် မူတည်ပါသည်။",
+      "for": "ရုပ်ရှင်များကို ခွင့်ပြုချက်မရှိဘဲ ပြန်လည်အသုံးပြု သို့မဟုတ် ပြန်တင်ခံနေရသော ရုပ်ရှင်ထုတ်လုပ်သူများ၊ စတူဒီယိုများ၊ ဖြန့်ချိသူများနှင့် အခွင့်အရေးပိုင်ရှင်များ။",
       "b": [
-        "စိတ်ကူးဖော်ထုတ်ခြင်း၊ Storyboard နှင့် ကြိုတင်စီစဉ်ခြင်း",
-        "ရိုက်ကူးခြင်းနှင့် ဒါရိုက်တာလုပ်ငန်း",
-        "တည်းဖြတ်ခြင်း၊ အရောင်နှင့် အသံ ပြီးစီးအောင်ပြင်ဆင်ခြင်း",
-        "ပလက်ဖောင်းတစ်ခုချင်းစီအတွက် သင့်တော်သော ဖော်မတ်ဖြင့် ပို့ဆောင်ခြင်း"
+        "ရုပ်ရှင်နှင့် ဖလင်များအတွက် Content ID claim",
+        "claim လုပ်ထားသော ခွင့်ပြုချက်မရှိ ဗီဒီယိုများမှ ဝင်ငွေ",
+        "ပလက်ဖောင်းစည်းမျဉ်းက ခွင့်ပြုပါက ခွင့်ပြုချက်မရှိသော အသုံးပြုမှုကို ရပ်တန့်ခြင်း",
+        "claim နှင့် ဝင်ငွေ အစီရင်ခံစာ"
       ],
       "s": [
-        "သင့်သီချင်း၊ စိတ်ကူးများနှင့် ဘတ်ဂျက်ကို မျှဝေပါ။",
-        "စိတ်ကူးကို စီစဉ်ပြီး ရိုက်ကူးတည်းဖြတ်ပါသည်။",
-        "နောက်ဆုံးဗီဒီယိုကို သင်အတည်ပြုပြီးနောက် ပလက်ဖောင်းတိုင်းအတွက် ပို့ဆောင်ပေးပါသည်။"
+        "သင့်ရုပ်ရှင်၊ ပိုင်ဆိုင်မှုအထောက်အထားနှင့် အခွင့်အရေးရှိသော နယ်မြေများကို ပို့ပေးပါ။",
+        "ကျွန်ုပ်တို့၏ Content ID ကိရိယာများသို့ ထည့်သွင်းပြီး ကိုက်ညီသော ဗီဒီယိုများကို စောင့်ကြည့်ပါမည်။",
+        "ဝင်ငွေရယူရန် သို့မဟုတ် အသုံးပြုမှုကို ရပ်တန့်ရန် claim လုပ်ပြီး အစီရင်ခံပါမည်။"
       ],
-      "detailTitle": "သီချင်း၏ခံစားချက်ကို ရုပ်ပုံဇာတ်လမ်းအဖြစ် ဖန်တီးပါ။",
-      "detailIntro": "ဂီတဗီဒီယိုထုတ်လုပ်မှုသည် ဖန်တီးမှုလမ်းညွှန်ချက်နှင့် လက်တွေ့အစီအစဉ်ကို ပေါင်းစပ်ပါသည်။ သီချင်း၊ ပရိသတ်နှင့် ဘတ်ဂျက်ကို အတူနားလည်ခြင်းက ကောင်းမွန်သောအစဖြစ်သည်။ EDO က အနုပညာရှင်နှင့် Label များနှင့်အတူ လိုအပ်ချက်သတ်မှတ်ခြင်း၊ ထုတ်လုပ်မှုစီစဉ်ခြင်းနှင့် သဘောတူထားသောနောက်ဆုံးတည်းဖြတ်မှုအထိ ဆောင်ရွက်ပါသည်။",
+      "detailTitle": "ခွင့်ပြုချက်မရှိ တင်ထားသော ဗီဒီယိုများကို ဝင်ငွေအဖြစ် ပြောင်းပါ၊ သို့မဟုတ် ရပ်တန့်ပါ။",
+      "detailIntro": "လူများက သင့်ရုပ်ရှင်များကို ခွင့်ပြုချက်မရှိဘဲ တင်ထားသောအခါ ရွေးချယ်စရာ ကောင်းနှစ်ခု ရှိပါသည်- ထိုဗီဒီယိုများမှ ဝင်ငွေကို ရယူခြင်း၊ သို့မဟုတ် ခွင့်ပြုချက်မရှိသော အသုံးပြုမှုကို ရပ်တန့်စေခြင်း။ Content ID claim ဖြင့် နှစ်မျိုးလုံးကို ကျယ်ကျယ်ပြန့်ပြန့် လုပ်နိုင်ပြီး EDO က သင့်အတွက် စီမံပေးပါသည်။",
       "focus": [
-        "ဖန်တီးမှု ဦးတည်ချက်",
-        "သီချင်း၏ခံစားချက်၊ သတင်းစကားနှင့် နမူနာစိတ်ကူးများမှ စတင်ပါ။ အယူအဆတိကျမှုက သရုပ်ဆောင်မှု၊ နေရာနှင့် ရုပ်ပုံပုံစံတို့ကို တစ်သမတ်တည်းရွေးချယ်ရန် ကူညီပါသည်။",
-        "လက်တွေ့ကျသော ထုတ်လုပ်မှုအစီအစဉ်",
-        "မရိုက်ကူးမီ အတိုင်းအတာ၊ အချိန်ဇယားနှင့် တာဝန်များကို သဘောတူပါ။ နေရာ၊ ပါဝင်သူ၊ ခွင့်ပြုချက်နှင့် ပေးအပ်မည့်ဖိုင်များကို ရရှိနိုင်သောအရင်းအမြစ်နှင့် ကိုက်ညီအောင် ဆွေးနွေးပါ။",
-        "ထုတ်ဝေမှုအတွက် တည်းဖြတ်ခြင်း",
-        "တည်းဖြတ်မှုသည် သရုပ်ဆောင်ချက်၊ အရှိန်အဟုန်နှင့် အသံကို ပေါင်းစပ်ပါသည်။ စစ်ဆေးသည့်အဆင့်၊ ပြင်ဆင်ခွင့်အကြိမ်နှင့် နောက်ဆုံးဖိုင်ပုံစံအပြင် အခြား version လိုအပ်ချက်ကိုပါ ကြိုတင်သဘောတူပါ။"
+        "claim လုပ်ပြီး ဝင်ငွေရယူခြင်း",
+        "တစ်စုံတစ်ဦးက သင့်ရုပ်ရှင် သို့မဟုတ် ၎င်း၏ အပိုင်းအစများကို တင်ထားသောအခါ Content ID claim ဖြင့် ထိုဗီဒီယိုမှ ဝင်ငွေကို သင့်ထံ ရောက်စေနိုင်ပါသည် (ပလက်ဖောင်းစည်းမျဉ်းနှင့် သင့်အခွင့်အရေးအတိုင်း)။",
+        "ခွင့်ပြုချက်မရှိ အသုံးပြုမှုကို ရပ်တန့်ခြင်း",
+        "ပလက်ဖောင်းစည်းမျဉ်းက ခွင့်ပြုပါက သင်နှစ်သက်သလို claim ဖြင့် ခွင့်ပြုချက်မရှိသော ဗီဒီယိုကို ပိတ်ဆို့ သို့မဟုတ် ဖယ်ရှားနိုင်ပါသည်။",
+        "လူများတင်သော ဗီဒီယိုများကို စောင့်ကြည့်ခြင်း",
+        "တင်သူများသည် ရုပ်ရှင်များကို နည်းမျိုးစုံဖြင့် ပြန်သုံးကြပါသည်။ claim သည် အခြေအနေနှင့် သင့်အခွင့်အရေးနှင့် ကိုက်ညီစေရန် ကိုက်ညီမှုများကို စောင့်ကြည့်ပြီး စစ်ဆေးပါသည်။"
       ],
-      "whyTitle": "EDO နှင့် ဗီဒီယိုကို ဘာကြောင့် ဖန်တီးသင့်သလဲ။",
-      "why": "EDO က ဖန်တီးမှုဆွေးနွေးချက်ကို ဗီဒီယိုထုတ်ဝေမည့်ပုံစံနှင့် ချိတ်ဆက်ပေးပါသည်။ စီမံကိန်းရေးဆွဲချိန်ကတည်းက ဖြန့်ချိရေးနှင့် မူပိုင်ခွင့်လိုအပ်ချက်များကို ဆွေးနွေးနိုင်သဖြင့် နောက်ဆုံးဖိုင်များက ထုတ်ဝေမှုအတွက် အသုံးဝင်စေပါသည်။ ထုတ်လုပ်ရေးမိတ်ဖက်ရွေးချယ်ရာတွင် စျေးနှုန်းအပြင် အယူအဆ၊ ပေးအပ်မည့်အရာ၊ ပြင်ဆင်ပုံနှင့် ဆက်သွယ်မှုကိုပါ စဉ်းစားပါ။",
+      "whyTitle": "ရုပ်ရှင်ကာကွယ်ရေးအတွက် EDO နှင့် ဘာကြောင့် လုပ်ကိုင်သင့်သလဲ။",
+      "why": "EDO သည် YouTube ချန်နယ်စီမံခန့်ခွဲမှုနှင့် မူပိုင်ခွင့်ကာကွယ်ရေးနှင့်အတူ Content ID claim ကို လုပ်ဆောင်ပေးသောကြောင့် ရုပ်ရှင်ပိုင်ရှင်များသည် claim၊ ဝင်ငွေနှင့် အစီရင်ခံစာကို အဖွဲ့တစ်ဖွဲ့တည်းက ကိုင်တွယ်ပေးသည်ကို ရရှိပါသည်။ အားလုံးကို ဖယ်ရှားပေးမည်ဟု ကတိပြုသူကို မဟုတ်ဘဲ ကိုက်ညီမှုများကို သေချာစစ်ဆေးပြီး ရှင်းလင်းစွာ အစီရင်ခံသော မိတ်ဖက်ကို ရွေးပါ။",
       "prepare": [
-        "သင့်သီချင်း၊ စာသားနှင့် ဖော်ပြလိုသောဇာတ်လမ်း သို့မဟုတ် ခံစားချက်။",
-        "ရုပ်ပုံနမူနာ၊ ပရိသတ်နှင့် ထုတ်ဝေလိုသောအချိန်။",
-        "ဘတ်ဂျက်အကွာအဝေး၊ နေရာစိတ်ကူးနှင့် ပါဝင်နိုင်သူများ။",
-        "လိုအပ်သောဗီဒီယိုဖိုင်ပုံစံ၊ version နှင့် ဖြန့်ချိရေးအစီအစဉ်။"
+        "သင့်ရုပ်ရှင် သို့မဟုတ် ထရေလာများနှင့် ကာကွယ်လိုသော ခေါင်းစဉ်များ။",
+        "ပိုင်ဆိုင်မှုအထောက်အထားနှင့် အခွင့်အရေးရှိသော နယ်မြေများ။",
+        "ရှိပြီးသား ဖြန့်ချိရေး သို့မဟုတ် လိုင်စင် သဘောတူစာချုပ်များ။",
+        "ပလက်ဖောင်း အသိပေးချက်များ သို့မဟုတ် အစောပိုင်း claim များ။"
       ],
       "faq": [
-        "မပြည့်စုံသေးသောစိတ်ကူးဖြင့် စနိုင်ပါသလား။",
-        "စနိုင်ပါသည်။ သီချင်း၊ နမူနာနှင့် ပရိသတ်ကို ခံစားစေလိုသည့်အရာကို မျှဝေပါ။ ပထမဆွေးနွေးမှုက လိုအပ်ချက်နှင့် အတိုင်းအတာကို သတ်မှတ်ရန် ကူညီပါသည်။",
-        "ရိုက်ကူးမှုနှင့် ပြင်ဆင်မှု အကန့်အသတ်မရှိပါသလား။",
-        "မဟုတ်ပါ။ ရိုက်ကူးမှု၊ တည်းဖြတ်အဆင့်၊ ပြင်ဆင်ခွင့်နှင့် ပေးအပ်မည့်အရာကို စီမံကိန်းအတိုင်းအတာတွင် သဘောတူရပါမည်။ အပြင်ဘက်ပြောင်းလဲမှုများကို သီးခြားဆွေးနွေးရပါမည်။",
-        "ထုတ်လုပ်မှုတွင် ဖြန့်ချိမှု ပါဝင်ပါသလား။",
-        "အဆိုပြုချက်တွင် နှစ်မျိုးလုံးမပါပါက သီးခြားဝန်ဆောင်မှုများဖြစ်သည်။ ထုတ်ဝေလိုသောနေရာကို ပြောပြ၍ အစီအစဉ်တစ်ခုလုံးကို ဆွေးနွေးနိုင်ပါသည်။"
+        "ခွင့်ပြုချက်မရှိ တင်ထားသမျှကို claim လုပ်နိုင်ပါသလား။",
+        "မရနိုင်ပါ။ claim များသည် သင့်အခွင့်အရေး၊ ကိုက်ညီသော အကြောင်းအရာနှင့် ပလက်ဖောင်းစစ်ဆေးမှုအပေါ် မူတည်ပါသည်။ ဝန်ဆောင်မှုတစ်ခုမှ တင်ထားသမျှကို claim လုပ်နိုင်ရန် သို့မဟုတ် ဖယ်ရှားနိုင်ရန် အာမခံ၍ မရပါ။",
+        "ဗီဒီယိုများကို ဖယ်ရှားမည့်အစား ဝင်ငွေယူနိုင်ပါသလား။",
+        "များသောအားဖြင့် ရနိုင်ပါသည်။ ပလက်ဖောင်းစည်းမျဉ်းက ခွင့်ပြုပါက Content ID claim ဖြင့် ကိုက်ညီသော ဗီဒီယိုမှ ဝင်ငွေရယူနိုင်ပြီး သင်နှစ်သက်ပါက ပိတ်ဆို့နိုင်ပါသည်။",
+        "တစ်စုံတစ်ဦး၏ အသုံးပြုမှုမှာ ခွင့်ပြုထားခြင်းဖြစ်နေပါက ဘာဖြစ်မလဲ။",
+        "ကိုက်ညီမှုများကို ဆက်လုပ်မီ စစ်ဆေးပါသည်။ လိုင်စင်များ၊ တရားမျှတသော အသုံးပြုမှုမေးခွန်းများနှင့် ယခင်သဘောတူညီချက်များကို ထည့်သွင်းစဉ်းစားသောကြောင့် claim များကို ပေါ့ပေါ့ဆဆ မပြုလုပ်ပါ။"
       ]
     }
   }

@@ -5,6 +5,7 @@ SRC = os.path.join(ROOT, "src")
 OUT = ROOT
 
 SERVICES = json.load(open(f"{SRC}/services.json", encoding="utf-8"))
+COUNTRIES = json.load(open(f"{SRC}/countries.json", encoding="utf-8"))
 sys.path.insert(0, SRC)
 import art
 MCN_COPY = json.load(open(f"{SRC}/mcn-copy.json", encoding="utf-8"))
@@ -17,7 +18,7 @@ ol{margin:0;padding:0;list-style:none}
 .sec--line{border-top:1px solid var(--line)}
 """
 JS = open(f"{SRC}/site.js", encoding="utf-8").read().replace(
-    "/*__SERVICES__*/[]", json.dumps(SERVICES, ensure_ascii=False)).replace(
+    "/*__SERVICES__*/[]", json.dumps(SERVICES + COUNTRIES, ensure_ascii=False)).replace(
     "/*__MCN_COPY__*/{}", json.dumps(MCN_COPY["my"], ensure_ascii=False))
 
 ICONS = {
@@ -28,6 +29,8 @@ ICONS = {
  "white-label": '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
  "api": '<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/>',
  "copyright": '<path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M14.8 9.6a3.3 3.3 0 1 0 0 4.8"/>',
+ "funding": '<circle cx="12" cy="12" r="8.5"/><path d="M12 6.5v11M9.2 9.4c.5-1 2.6-1.4 3.6-.5 1 .9.6 2-.9 2.4l-1.7.5c-1.5.4-1.9 1.5-.9 2.4 1 .9 3.2.6 3.7-.6"/>',
+ "film-protection": '<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M3 8l3-4h3L6 8M9 8l3-4h3l-3 4M15 8l3-4h3l-3 4"/><path d="M9.5 14l2 2 3.5-3.5"/>',
  "video-production": '<rect x="3" y="9" width="18" height="11" rx="2"/><path d="M3 9l3-5h4L7 9M10 9l3-5h4l-3 5M17 9l3-5"/>',
 }
 APP_LOGIN = "https://mm.eminentdestino.com/login"
@@ -46,6 +49,7 @@ def header(home):
         <a href="{idx}#services" data-i18n="nav.services">Services</a>
         <a href="{idx}#mcn" data-i18n="nav.mcn">YouTube MCN</a>
         <a href="{idx}#partners" data-i18n="nav.partners">Partners &amp; API</a>
+        <a href="{idx}#markets" data-i18n="nav.markets">Markets</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>'''
     return f'''
 <header class="hdr">
@@ -76,8 +80,9 @@ def header(home):
   </div>
 </header>'''
 
-def footer(home):
-    pre = "services/" if home else ""
+def footer(home, pre=None):
+    cpre = "countries/" if home else "../countries/"
+    pre = pre if pre is not None else ("services/" if home else "")
     idx = "" if home else "../index.html"
     brand = "#top" if home else "../index.html"
     links = "".join(f'<li><a href="{pre}{s["id"]}.html" data-s="{s["id"]}|t">{esc(s["en"]["t"])}</a></li>' for s in SERVICES)
@@ -116,11 +121,15 @@ def footer(home):
         </ul>
       </div>
     </div>
+    <div class="ftr__markets"><span data-i18n="nav.markets">Markets</span>
+      <a href="{cpre}singapore.html" data-i18n="c.sg">Singapore</a><a href="{cpre}myanmar.html" data-i18n="c.mm">Myanmar</a><a href="{cpre}thailand.html" data-i18n="c.th">Thailand</a>
+    </div>
     <div class="ftr__legal">
-      <span>© <span id="yr">2026</span> Eminent Destino</span>
+      <span>© <span id="yr">2026</span> EMINENT DESTINO PTE. LTD. <span data-i18n="ft.rights">All rights reserved.</span></span>
       <a href="{'' if home else '../'}singapore-data-protection.html" data-i18n="ft.dp">Singapore Data Protection</a>
       <a href="#top" data-i18n="ft.top">Back to top</a>
     </div>
+    <p class="ftr__note" data-i18n="ft.note">Some of our services and payout options may not be available in every country because of local restrictions. We provide our services through our branches in different countries.</p>
   </div>
 </footer>'''
 
@@ -191,12 +200,13 @@ FLOW = '''
 PAYOUT_CHIPS = '''
         <div class="chipgroup">
           <h3 data-i18n="mcn.methods">Payout methods</h3>
-          <ul class="chips"><li data-i18n="pay.1">Bank transfer</li><li data-i18n="pay.2">PayNow</li><li>GrabPay</li><li>Payoneer</li><li>PayPal</li></ul>
+          <ul class="chips"><li data-i18n="pay.1">Bank transfer</li><li>KBZ Pay</li><li data-i18n="pay.crypto">Crypto</li><li data-i18n="pay.2">PayNow</li><li>GrabPay</li><li>Payoneer</li><li>PayPal</li><li class="more" data-i18n="pay.more">and many more</li></ul>
         </div>
         <div class="chipgroup">
           <h3 data-i18n="mcn.currency">Payout currencies</h3>
-          <ul class="chips"><li data-i18n="pay.mmk">SGD</li><li>USD</li></ul>
-        </div>'''
+          <ul class="chips"><li>SGD</li><li>MMK</li><li>THB</li><li>USD</li><li>EUR</li><li>GBP</li></ul>
+        </div>
+        <p class="atoz" data-i18n="pay.atoz">Payouts from A to Z: bank transfer, wallets like KBZ Pay and PayNow, crypto and more. We send payments to creators and partners around the world, subject to each country's rules and compliance checks.</p>'''
 
 SITE = "https://www.eminentdestino.com"
 
@@ -234,8 +244,8 @@ def head(title, desc, path, service=None):
 </style>
 </head>'''
 
-def page(title, desc, root, page_id, home, main, service=None):
-    path = "/" if home else f"/services/{page_id}.html"
+def page(title, desc, root, page_id, home, main, service=None, path=None, svc_pre=None):
+    path = path or ("/" if home else f"/services/{page_id}.html")
     return f'''{head(title, desc, path, service)}
 <body data-root="{root}" data-page="{page_id}">
 <div id="progress" aria-hidden="true"></div>
@@ -243,7 +253,7 @@ def page(title, desc, root, page_id, home, main, service=None):
 <main id="top">
 {main}
 </main>
-{footer(home)}
+{footer(home, svc_pre)}
 <script>
 {JS}
 </script>
@@ -258,7 +268,7 @@ def tiles():
         cls = "tile"
         if i == 0: cls += " tile--hot"
         if i in (4, 5): cls += " tile--soft tile--half"
-        if i in (2, 3, 6, 7): cls += " tile--half"
+        if i in (2, 3, 6, 7, 8, 9): cls += " tile--half"
         who = f'<span class="who" data-s="{s["id"]}|who">{esc(s["en"]["who"])}</span>' if "who" in s["en"] else ""
         out.append(f'''
         <a class="{cls}" href="services/{s["id"]}.html" data-tilt data-reveal style="--d:{(i%3)*0.08:.2f}s">
@@ -430,13 +440,15 @@ def access():
 
 # ---------------------------------------------------------------- SEA MARKETS
 FOCUS = [("sg", "Singapore", "Our headquarters and regional hub.", "SG"),
-         ("mm", "Myanmar", "Our local office and home market.", "MM"),
-         ("th", "Thailand", "A main focus market for creator and music services.", "TH")]
+         ("mm", "Myanmar", "Our office and operations.", "MM"),
+         ("th", "Thailand", "Creator and music services for Thai creators and companies.", "TH")]
 OTHERS = [("my", "Malaysia"), ("id", "Indonesia"), ("vn", "Vietnam"), ("ph", "Philippines"),
           ("kh", "Cambodia"), ("la", "Laos"), ("bn", "Brunei")]
 # pin positions on the stylised map (left %, top %)
 PINS = {"mm": (26, 27), "th": (41, 45), "sg": (50, 80), "my": (45, 63), "id": (66, 88), "vn": (62, 38),
         "ph": (84, 36), "kh": (53, 56), "la": (47, 32), "bn": (70, 66)}
+
+SLUG = {"sg": "singapore", "mm": "myanmar", "th": "thailand"}
 
 def markets():
     pins = ""
@@ -447,12 +459,12 @@ def markets():
         x, y = PINS[code]
         pins += f'<span class="seapin" style="left:{x}%;top:{y}%"><i></i><b data-i18n="c.{code}">{name}</b></span>'
     cards = "".join(f'''
-        <article class="mk-card" data-reveal style="--d:{n*0.1:.1f}s">
+        <a class="mk-card" href="countries/{SLUG[code]}.html" data-reveal style="--d:{n*0.1:.1f}s">
           <span class="mk-card__code" aria-hidden="true">{c}</span>
-          <span class="mk-card__tag"><i></i><span data-i18n="mk.focus">Main focus</span></span>
           <h3 data-i18n="c.{code}">{name}</h3>
           <p data-i18n="mk.d.{code}">{d}</p>
-        </article>''' for n, (code, name, d, c) in enumerate(FOCUS))
+          <span class="mk-card__go"><span data-i18n="cty.go">View country page</span>{ARROW}</span>
+        </a>''' for n, (code, name, d, c) in enumerate(FOCUS))
     chips = "".join(f'<li data-i18n="c.{code}">{name}</li>' for code, name in OTHERS)
     return f'''
   <section class="sec mk" id="markets">
@@ -480,7 +492,7 @@ def markets():
 '''
 
 def sea_strip():
-    chips = "".join(f'<li class="on" data-i18n="c.{code}">{name}</li>' for code, name, _d, _c in FOCUS) + \
+    chips = "".join(f'<li data-i18n="c.{code}">{name}</li>' for code, name, _d, _c in FOCUS) + \
             "".join(f'<li data-i18n="c.{code}">{name}</li>' for code, name in OTHERS)
     return f'''
   <section class="sec sea-strip">
@@ -491,22 +503,51 @@ def sea_strip():
   </section>
 '''
 
+def why_section():
+    pillars = [("why.1", "Everything in one place", "YouTube MCN, Facebook Pages, distribution, publishing, copyright, film protection, white label, API, video production and funding, all with one team."),
+               ("why.2", "Pay from A to Z", "Bank transfer, KBZ Pay, crypto, PayNow, GrabPay, Payoneer, PayPal and many more. We aim to send your payment wherever you are, subject to local rules."),
+               ("why.3", "Branches in different countries", "Our branches across countries let us provide services where restrictions apply elsewhere."),
+               ("why.4", "A higher standard of service", "We hold ourselves to a higher standard than the typical provider: clear statements, honest guidance and a team that knows your market.")]
+    cards = "".join(f'''
+        <article class="why__i" data-reveal style="--d:{n*0.08:.2f}s">
+          <span class="why__n" aria-hidden="true">0{n+1}</span>
+          <h3 data-i18n="{k}t">{t}</h3>
+          <p data-i18n="{k}d">{d}</p>
+        </article>''' for n, (k, t, d) in enumerate(pillars))
+    methods = ["Bank transfer", "KBZ Pay", "Crypto", "PayNow", "GrabPay", "Payoneer", "PayPal", "and many more"]
+    ticker = "".join(f'<div class="marquee__item">{m}</div>' for m in methods * 2)
+    return f'''
+  <section class="sec why" id="why">
+    <div class="wrap why__grid">
+      <div data-reveal>
+        <p class="why__eyebrow"><i></i><span data-i18n="why.eyebrow">Why Eminent Destino</span></p>
+        <h2 data-i18n="why.title">All in one platform. Everything in one place.</h2>
+        <p class="lead" data-i18n="why.lead">Most providers do one thing. We cover everything a creator, label or partner needs under one roof, and we hold ourselves to a higher standard of service than the others.</p>
+        <a class="btn" href="{APP_APPLY}"><span data-i18n="pt.btn1">Join us</span>{ARROW}</a>
+      </div>
+      <div class="why__cards">{cards}
+      </div>
+    </div>
+    <div class="marquee why__ticker" aria-hidden="true"><div class="marquee__track">{ticker}</div></div>
+  </section>
+'''
+
 def marquee():
     items = "".join(f'<div class="marquee__item" data-s="{s["id"]}|t">{esc(s["en"]["t"])}</div>' for s in SERVICES)
     return items + items
 
 MCN_ROWS = [
- ("Join our MCN", "Join EDO's Multi-Channel Network for your YouTube channels and Facebook Pages. After a quick channel review, our team handles onboarding and setup.",
+ ("Put your channels under our network", "YouTube MCN means YouTube Multi-Channel Network. Place your channels under our network at a low revenue share. After a quick channel review, our team handles onboarding and setup.",
   '<circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.7-4.7 5.5-4.7s4.9 1.7 5.5 4.7"/><path d="M16 5.5a3 3 0 0 1 0 5.8M18 14.6c1.6.6 2.6 2.1 3 4.4"/>'),
- ("AdSense help and policy guidance", "We help with AdSense-related issues and give you clear YouTube policy guidance, so your channel stays in good standing. We can't promise approval where platform policy doesn't allow it.",
+ ("Channel policy issues and guidance", "Get help with channel policy issues and guidance on all kinds of YouTube policies, so your channel stays in good standing. We can't promise approval where platform policy doesn't allow it.",
   '<path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/>'),
  ("Monthly, on-time payments", "You are paid every month, on time, with clear statements that show how your earnings were calculated.",
   '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
- ("Choose your payout method", "Bank transfer, PayNow, GrabPay, Payoneer or PayPal. Pick whatever works best for you.",
-  '<rect x="3" y="6" width="18" height="12" rx="3"/><circle cx="12" cy="12" r="2.6"/>'),
- ("SGD or USD", "Get paid directly in SGD, or in USD if you prefer. The exchange rate is shown before every payout.",
+ ("Content editing and production", "Get content editing and production support for your channel, so you can focus on creating.",
+  '<rect x="3" y="9" width="18" height="11" rx="2"/><path d="M3 9l3-5h4L7 9M10 9l3-5h4l-3 5M17 9l3-5"/>'),
+ ("Payouts by country", "Payout currency and method depend on your country. We pay in SGD, MMK, THB, USD, EUR and GBP. See your country page for the details.",
   '<path d="M7 7h11l-3-3M17 17H6l3 3"/>'),
- ("Competitive payout rate", "A competitive revenue share with no hidden EDO fees. Any personal or local taxes remain your responsibility.",
+ ("A low revenue share", "Creators and partners get a low revenue share with no hidden EDO fees. Any personal or local taxes remain your responsibility.",
   '<path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/>'),
  ("Dedicated support team", "Talk to a team that understands creators, payments and everyday channel problems.",
   '<path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 9.5h7M8.5 12.5h4"/>'),
@@ -563,9 +604,9 @@ def home_main():
           {art.MAP}
         </div>
         <div class="stats" data-reveal style="--d:.15s">
-          <div class="stat"><b data-count="8">0</b><span data-i18n="stat.1">Services</span></div>
-          <div class="stat"><b data-count="5">0</b><span data-i18n="stat.2">Payout methods</span></div>
-          <div class="stat"><b class="sm">SGD + USD</b><span data-i18n="stat.3">Payout currencies</span></div>
+          <div class="stat"><b data-count="10">0</b><span data-i18n="stat.1">Services</span></div>
+          <div class="stat"><b class="sm" data-i18n="stat.2v">A to Z</b><span data-i18n="stat.2">Payout methods</span></div>
+          <div class="stat"><b class="sm" data-i18n="stat.3v">6 currencies</b><span data-i18n="stat.3">Payout currencies</span></div>
           <div class="stat"><b class="sm" data-i18n="stat.4v">Monthly</b><span data-i18n="stat.4">Payout cycle</span></div>
         </div>
       </div>
@@ -580,11 +621,6 @@ def home_main():
           <small data-i18n="gl.offices">Offices</small>
           <strong data-i18n="gl.offices.v">Myanmar · Bangladesh · UAE · USA</strong>
         </article>
-        <article class="glance__i glance__i--hot" data-reveal style="--d:.2s">
-          <span class="glance__code" aria-hidden="true">SEA</span>
-          <small data-i18n="gl.focus">Main focus</small>
-          <strong data-i18n="gl.focus.v">Singapore · Myanmar · Thailand</strong>
-        </article>
       </div>
     </div>
   </section>
@@ -594,7 +630,7 @@ def home_main():
     <div class="wrap">
       <div class="svc-head" data-reveal>
         <h2 data-i18n="svc.title">Everything your music and channels need.</h2>
-        <p data-i18n="svc.sub">Eight services, one partner. Open any service to see how it works.</p>
+        <p data-i18n="svc.sub">Ten services, one partner. Open any service to see how it works.</p>
       </div>
       <div class="explorer" data-reveal>
         <div class="explorer__intro"><p data-i18n="explore.label">FIND YOUR STARTING POINT</p><h3 data-i18n="explore.title">What do you need help with?</h3></div>
@@ -610,11 +646,12 @@ def home_main():
     </div>
   </section>
 
+{why_section()}
   <section class="sec" id="mcn">
     <div class="wrap mcn">
       <div class="mcn__side" data-reveal>
-        <h2 data-i18n="mcn.title">Monetize across Southeast Asia with EDO.</h2>
-        <p class="lead" data-i18n="mcn.intro">Grow your YouTube and Facebook channels with EDO. Join our Multi-Channel Network (MCN) and earn through our managed network, with policy guidance and support from a dedicated team.</p>{PAYOUT_CHIPS}
+        <h2 data-i18n="mcn.title">YouTube MCN. Your channels, our network.</h2>
+        <p class="lead" data-i18n="mcn.intro">YouTube MCN means YouTube Multi-Channel Network. Put your channels under our network at a low revenue share and get great service: content editing and production, help with channel policy issues and all kinds of guidance. Join us.</p>{PAYOUT_CHIPS}
         <a class="btn" href="#contact" data-interest="youtube-mcn"><span data-i18n="mcn.cta">Join the MCN</span>{ARROW}</a>
         {art.STUDIO}
       </div>
@@ -625,14 +662,44 @@ def home_main():
 
   <section class="sec wl" id="partners">
     <div class="wrap">
+      <div class="pt__head" data-reveal>
+        <p class="pt__eyebrow"><i></i><span data-i18n="pt.eyebrow">White label &amp; API partners</span></p>
+        <h2 class="pt__title" data-i18n="pt.title">Partner with Eminent Destino.</h2>
+        <p class="pt__lead" data-i18n="pt.lead">Companies in Myanmar, Thailand and Singapore can partner with us. We provide white label and API services to partners, with custom rates and a low revenue share.</p>
+        <div class="pt__open"><span data-i18n="pt.open">Open to companies in</span>
+          <a href="countries/myanmar.html" data-i18n="c.mm">Myanmar</a><a href="countries/thailand.html" data-i18n="c.th">Thailand</a><a href="countries/singapore.html" data-i18n="c.sg">Singapore</a>
+        </div>
+      </div>
+      <div class="pt__cards">
+        <article class="pt__card" data-reveal>
+          <div class="pt__art">{art.SERVICE_ART["white-label"]}</div>
+          <h3 data-i18n="pt.c1t">White label</h3>
+          <p data-i18n="pt.c1d">Run our platform under your own brand: your name, your logo, your domain.</p>
+        </article>
+        <article class="pt__card" data-reveal style="--d:.1s">
+          <div class="pt__art">{art.SERVICE_ART["api"]}</div>
+          <h3 data-i18n="pt.c2t">API services</h3>
+          <p data-i18n="pt.c2d">Connect your own platform straight to ours and automate the work.</p>
+        </article>
+        <article class="pt__card" data-reveal style="--d:.2s">
+          <div class="pt__art">{art.RATE_ART}</div>
+          <h3 data-i18n="pt.c3t">Custom rates</h3>
+          <p data-i18n="pt.c3d">Partners get custom rates with a low revenue share. Tell us about your business and we will make you an offer.</p>
+        </article>
+      </div>
+      <div class="pt__join" data-reveal>
+        <div><h3 data-i18n="pt.join">Join us.</h3><p data-i18n="pt.joinp">Tell us about your company and our team will get back to you.</p></div>
+        <div class="pt__btns">
+          <a class="btn" href="{APP_APPLY}"><span data-i18n="pt.btn1">Join us</span>{ARROW}</a>
+          <a class="btn btn--dark" href="#contact" data-interest="api"><span data-i18n="wl.cta1">Request API access</span></a>
+        </div>
+      </div>
+      <h2 class="wl__sub" data-reveal data-i18n="pt.sub">Everything included</h2>
       <div class="wl__grid">
         <div data-reveal>
-          <h2 data-i18n="wl.title">One system. Your brand on top.</h2>
-          <p class="lead" data-i18n="wl.intro">White label and API services for labels, distributors and B2B clients: run EDO's distribution, MCN and rights tools under your own brand, or connect your own platform straight to ours.</p>
           <div class="feats">{wl_feats()}
           </div>
           <div class="wl__cta">
-            <a class="btn btn--white" href="#contact" data-interest="api"><span data-i18n="wl.cta1">Request API access</span>{ARROW}</a>
             <a class="btn btn--ghost" href="services/white-label.html"><span data-i18n="wl.cta2">See white-label services</span></a>
           </div>
         </div>
@@ -655,7 +722,7 @@ def service_details(s):
       <span class="service-card__number" aria-hidden="true">0{k+1}</span>
       {field(f"focus.{k*2}", "h3")}{field(f"focus.{k*2+1}", "p")}</article>''' for k in range(3))
     checklist = "".join(f'<li>{CHECK}{field(f"prepare.{k}")}</li>' for k in range(len(en["prepare"])))
-    faqs = "".join(f'''<details class="service-faq" data-reveal>
+    faqs = "".join(f'''<details class="service-faq" data-reveal open>
       <summary>{field(f"faq.{k}")}<span class="service-faq__icon" aria-hidden="true"></span></summary>
       {field(f"faq.{k+1}", "p")}</details>''' for k in range(0, len(en["faq"]), 2))
     return f'''
@@ -849,6 +916,101 @@ def service_main(i):
   </section>
 '''
 
+# ---------------------------------------------------------------- COUNTRY PAGES
+def country_main(c):
+    cid, en, code = c["id"], c["en"], c["cid"]
+    def f(key, tag="span", attrs=""):
+        parts = key.split(".")
+        value = en[parts[0]] if len(parts) == 1 else en[parts[0]][int(parts[1])]
+        return f'<{tag} data-s="{cid}|{key}" {attrs}>{esc(value)}</{tag}>'
+    name = {"mm": "Myanmar", "sg": "Singapore", "th": "Thailand"}[code]
+    bullets = "".join(f'<li>{CHECK}{f(f"b.{k}")}</li>' for k in range(len(en["b"])))
+    cur = "".join(f'<li>{f(f"cur.{k}")}</li>' for k in range(len(en["cur"])))
+    meth = ""
+    if en.get("meth"):
+        meth = '<div class="chipgroup"><h3 data-i18n="cty.meth">Payout methods</h3><ul class="chips">' + "".join(f'<li>{f(f"meth.{k}")}</li>' for k in range(len(en["meth"]))) + '</ul></div>'
+    via = ""
+    if "via_t" in en:
+        via = f'''
+      <div class="payvia" data-reveal style="--d:.1s">
+        {f("via_t", "h3")}
+        <div class="payflow" aria-hidden="true">
+          <div class="payflow__n"><b data-i18n="c.ae">United Arab Emirates</b><small data-i18n="pf.branch">Eminent Destino branch</small></div>
+          <span class="payflow__line"><i></i></span>
+          <div class="payflow__n payflow__n--to"><b data-i18n="c.{code}">{name}</b><small data-i18n="pf.creators">Creators and partners</small></div>
+        </div>
+        {f("via_p", "p")}
+      </div>'''
+    notes = "".join(f'<li><span class="note__i">i</span>{f(f"n.{k}")}</li>' for k in range(len(en["n"])))
+    svcs = "".join(f'<a href="../services/{x["id"]}.html"><span class="ico">{svg(ICONS[x["id"]])}</span><span data-s="{x["id"]}|t">{esc(x["en"]["t"])}</span></a>' for x in SERVICES)
+    others = "".join(f'''<a class="cty-other" href="{o["slug"]}.html"><span class="cty-other__code" aria-hidden="true">{o["code"]}</span><strong data-s="{o["id"]}|t">{esc(o["en"]["t"])}</strong>{ARROW}</a>''' for o in COUNTRIES if o["id"] != cid)
+    return f'''
+  <section class="sp-hero cty-hero">
+    <div class="sp-art cty-art" aria-hidden="true">{art.PIN}</div>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n="crumb.home">Home</a><span aria-hidden="true">/</span>
+        <a href="../index.html#markets" data-i18n="cty.crumb">Markets</a><span aria-hidden="true">/</span>
+        <span data-i18n="c.{code}">{name}</span>
+      </nav>
+      <div class="sp-ico cty-code">{c["code"]}</div>
+      <h1 data-s="{cid}|t">{esc(en["t"])}</h1>
+      <p class="sp-tag" data-s="{cid}|tag">{esc(en["tag"])}</p>
+      <div class="sp-hero__cta">
+        <a class="btn btn--white" href="{APP_APPLY}"><span data-i18n="nav.apply">Apply</span>{ARROW}</a>
+        <a class="btn btn--ghost" href="#contact"><span data-i18n="sp.start">Get started</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--tint">
+    <div class="wrap sp-body">
+      <div data-reveal>{f("p", "p", 'class="lead"')}</div>
+      <div data-reveal style="--d:.1s">
+        <h3 class="sp-list__h" data-i18n="cty.what">What we do here</h3>
+        <ul class="sp-list">{bullets}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="payments">
+    <div class="wrap">
+      <div class="cty-pay">
+        <div data-reveal>
+          <p class="service-eyebrow" data-i18n="cty.pay">Payments</p>
+          <h2 data-i18n="cty.paywhy">How you get paid</h2>
+          {f("pay_p", "p", 'class="lead"')}
+          <div class="chipgroup"><h3 data-i18n="cty.cur">Payout currencies</h3><ul class="chips">{cur}</ul></div>
+          {meth}
+        </div>{via}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--tint">
+    <div class="wrap">
+      <h2 data-reveal data-i18n="cty.for">Services</h2>
+      <div class="cty-svcs" data-reveal>{svcs}</div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2 data-reveal data-i18n="cty.good">Good to know</h2>
+      <ul class="cty-notes" data-reveal>{notes}</ul>
+    </div>
+  </section>
+
+  <section class="sec sec--tint">
+    <div class="wrap">
+      <h2 style="font-size:clamp(1.6rem,3vw,2.4rem)" data-reveal data-i18n="cty.others">Other countries</h2>
+      <div class="cty-others" data-reveal>{others}</div>
+    </div>
+  </section>
+{sea_strip()}
+{contact(True)}
+'''
+
 # ---------------------------------------------------------------- WRITE
 os.makedirs(f"{OUT}/services", exist_ok=True); os.makedirs(f"{OUT}/assets", exist_ok=True)
 for old in os.listdir(f"{OUT}/services"):
@@ -874,7 +1036,16 @@ for i, s in enumerate(SERVICES):
 
 open(f"{OUT}/singapore-data-protection.html", "w", encoding="utf-8").write(dp_page())
 
-urls = [SITE + "/"] + [SITE + "/services/" + s["id"] + ".html" for s in SERVICES]
+os.makedirs(f"{OUT}/countries", exist_ok=True)
+for old in os.listdir(f"{OUT}/countries"):
+    if old.endswith(".html"): os.remove(os.path.join(OUT, "countries", old))
+for c in COUNTRIES:
+    nm = {"mm": "Myanmar", "sg": "Singapore", "th": "Thailand"}[c["cid"]]
+    open(f'{OUT}/countries/{c["slug"]}.html', "w", encoding="utf-8").write(
+        page(f"Eminent Destino in {nm} | Creator, Music & B2B Services", c["en"]["tag"] + " " + c["en"]["p"][:110], "../", c["id"], False,
+             country_main(c), path=f'/countries/{c["slug"]}.html', svc_pre="../services/"))
+
+urls = [SITE + "/"] + [SITE + "/services/" + s["id"] + ".html" for s in SERVICES] + [SITE + "/countries/" + c["slug"] + ".html" for c in COUNTRIES]
 open(f"{OUT}/sitemap.xml", "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{url}</loc></url>\n' for url in urls) + '</urlset>\n')
 open(f"{OUT}/robots.txt", "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 
@@ -904,7 +1075,7 @@ Optional WebM:
 write_once(f"{OUT}/README.txt", """EMINENT DESTINO WEBSITE
 =======================
 index.html              Home page            (generated)
-services/*.html         8 service pages      (generated)
+services/*.html         10 service pages      (generated)
 assets/                 Put logo.png and hero.mp4 here (see assets/README.txt)
 src/                    SOURCE: services.json (service text EN+Burmese), style.css, site.js
 build.py                Regenerates index.html and services/*.html from src/
@@ -944,7 +1115,7 @@ write_once(f"{OUT}/CLAUDE.md", """# Eminent Destino (EDO) website
 Static multi-page site, deployed by Cloudflare Pages straight from this repo (no build step on Cloudflare).
 
 ## How it is organised
-- `src/services.json`  Text of the 8 service pages, English (`en`) and Burmese (`my`). One source for tiles, pages, footer and the contact form.
+- `src/services.json`  Text of the 10 service pages, English (`en`) and Burmese (`my`). One source for tiles, pages, footer and the contact form.
 - `src/site.js`        All behaviour: EN/Burmese switch (the `MY` object holds Burmese for the static text), hero video loader, logo loader, contact form, API sample.
 - `src/style.css`      All styling. Orange #FF6B00 and white. Fully responsive.
 - `build.py`           Generates `index.html` and `services/*.html` (each file is self-contained: CSS and JS are inlined).
